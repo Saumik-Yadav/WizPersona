@@ -1,0 +1,1001 @@
+StudentID,Courage,Ambition,Intelligence,Loyalty,DADA_Skill,Potions_Skill,Charms_Skill,Herbology_Skill,Quidditch_Player,Favorite_Spell,Wand_Core,Blood_Status,Galleons_Inherited,Favorite_Muggle_Subject,House
+3737,8,1,4,7,8,5,5.0,3.0,True,Stupefy,Unicorn Hair,Pure-blood,261.0,Science,Gryffindor
+3969,5,3,4,8,8,7,,9.0,True,Protego,Phoenix Feather,Muggle-born,551.0,Music,Hufflepuff
+4161,3,8,10,7,8,8,10.0,6.0,False,Protego,Dragon Heartstring,Half-blood,399.0,Science,Ravenclaw
+3893,5,10,9,3,8,9,4.0,,False,Expelliarmus,Dragon Heartstring,Half-blood,1226.0,Geography,Slytherin
+3699,5,6,3,9,8,6,5.0,9.0,False,Stupefy,Phoenix Feather,Muggle-born,532.0,Mathematics,Hufflepuff
+4182,4,8,5,5,4,7,8.0,6.0,False,Stupefy,Unicorn Hair,Pure-blood,1427.0,Science,Slytherin
+3580,7,6,5,9,7,5,6.0,10.0,True,Protego,Dragon Heartstring,Muggle-born,620.0,Art,Hufflepuff
+3035,4,8,7,3,5,7,6.0,,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,629.0,Geography,Slytherin
+4115,10,6,4,9,10,1,8.0,5.0,False,Protego,Dragon Heartstring,Muggle-born,,Science,Gryffindor
+3516,4,4,4,9,4,4,7.0,7.0,False,Expelliarmus,Phoenix Feather,Pure-blood,441.0,Science,Hufflepuff
+3734,5,10,6,2,7,10,8.0,5.0,False,Stupefy,Dragon Heartstring,Pure-blood,1367.0,Music,Slytherin
+3842,4,5,7,9,6,5,8.0,7.0,False,Protego,Unicorn Hair,Pure-blood,766.0,Geography,Hufflepuff
+3686,5,8,10,7,7,9,8.0,6.0,False,Protego,Dragon Heartstring,Pure-blood,,History,Ravenclaw
+3617,8,5,8,9,10,4,5.0,6.0,True,Stupefy,Unicorn Hair,Half-blood,98.0,Mathematics,Gryffindor
+4130,4,5,4,8,6,4,7.0,8.0,False,Stupefy,Unicorn Hair,Pure-blood,760.0,Art,Hufflepuff
+3179,8,2,5,7,7,4,8.0,5.0,True,expeliarmus,Dragon Heartstring,Half-blood,,Mathematics,Gryffindor
+3526,5,4,8,7,5,6,8.0,4.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,,Art,Ravenclaw
+3904,7,6,8,8,7,6,8.0,4.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,,Mathematics,Ravenclaw
+3547,8,2,6,9,7,Unknown,8.0,3.0,True,Expelliarmus,Dragon Heartstring,Half-blood,64.0,Music,Gryffindor
+3768,5,8,9,6,8,9,7.0,7.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,658.0,Mathematics,Slytherin
+4082,8,3,4,9,6,8,5.0,8.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,886.0,Art,Hufflepuff
+3886,8,6,6,8,9,3,6.0,3.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,282.0,History,Gryffindor
+4002,5,5,9,4,5,9,8.0,6.0,False,Lumos,Unicorn Hair,Half-blood,438.0,Art,Ravenclaw
+3203,6,6,9,6,5,9,10.0,6.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,182.0,Art,Ravenclaw
+3434,7,1,4,9,8,3,7.0,6.0,False,Stupify,Phoenix Feather,Half-blood,335.0,Mathematics,Gryffindor
+3625,6,7,10,5,8,8,8.0,7.0,True,Stupefy,Dragon Heartstring,Half-blood,684.0,Art,Ravenclaw
+3023,7,4,8,5,8,7,9.0,,False,Expelliarmus,Unicorn Hair,Muggle-born,164.0,Geography,Ravenclaw
+3165,8,2,6,8,8,6,8.0,9.0,False,Expelliarmus,Phoenix Feather,Muggle-born,,Science,Hufflepuff
+3885,6,5,3,8,6,6,5.0,8.0,True,Protego,Dragon Heartstring,Muggle-born,351.0,History,Hufflepuff
+3174,4,4,9,7,7,9,8.0,4.0,False,Stupefy,Unicorn Hair,Half-blood,110.0,Art,Ravenclaw
+3786,10,4,6,6,8,1,6.0,6.0,False,Lumos,Dragon Heartstring,Half-blood,328.0,Art,Gryffindor
+3028,4,10,8,3,8,7,,5.0,True,Lumos,Dragon Heartstring,Pure-blood,1586.0,Mathematics,Slytherin
+3909,3,8,6,5,7,7,8.0,3.0,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,,Art,Slytherin
+3928,4,7,10,5,9,Unknown,,7.0,False,expeliarmus,Dragon Heartstring,Muggle-born,603.0,Music,Ravenclaw
+4011,9,2,5,8,8,3,,5.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,103.0,Art,Gryffindor
+3887,5,4,10,5,5,9,9.0,4.0,False,Lumos,Phoenix Feather,Half-blood,,History,Ravenclaw
+4139,7,5,3,10,4,6,7.0,,False,Stupefy,Dragon Heartstring,Half-blood,800.0,Geography,Hufflepuff
+3543,8,5,5,8,8,5,5.0,7.0,True,Expelliarmus,Phoenix Feather,Muggle-born,,Mathematics,Hufflepuff
+3676,9,3,8,9,9,5,6.0,3.0,True,Lumos,Phoenix Feather,Half-blood,373.0,History,Gryffindor
+3121,5,4,10,4,8,9,8.0,4.0,False,Lumos,Unicorn Hair,Half-blood,185.0,History,Ravenclaw
+4187,8,3,6,10,4,7,7.0,7.0,False,expeliarmus,Phoenix Feather,Muggle-born,646.0,Science,Hufflepuff
+3628,4,10,8,6,4,7,5.0,,False,Protego,Phoenix Feather,Pure-blood,1891.0,Science,Slytherin
+3542,5,6,7,9,6,5,8.0,8.0,False,Protego,Dragon Heartstring,Half-blood,316.0,Geography,Hufflepuff
+3283,4,2,3,8,7,5,6.0,9.0,False,Lumos,Unicorn Hair,Muggle-born,571.0,Art,Hufflepuff
+3863,5,9,5,4,7,10,8.0,4.0,False,Lumos,Unicorn Hair,Pure-blood,920.0,History,Slytherin
+3282,3,9,8,4,8,7,5.0,4.0,True,Expelliarmus,Unicorn Hair,Pure-blood,1232.0,Geography,Slytherin
+3938,5,9,6,4,8,10,7.0,3.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,692.0,Art,Slytherin
+3218,8,3,4,7,8,1,6.0,5.0,False,Protego,Unicorn Hair,Half-blood,179.0,Mathematics,Gryffindor
+3824,6,5,10,6,5,9,9.0,5.0,False,Lumos,Phoenix Feather,Muggle-born,487.0,History,Ravenclaw
+3982,5,9,6,2,4,8,6.0,3.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,1072.0,History,Slytherin
+4171,7,6,8,4,5,5,8.0,6.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,375.0,History,Ravenclaw
+3836,10,3,5,9,8,1,8.0,4.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,407.0,History,Gryffindor
+3690,6,3,3,8,8,5,7.0,7.0,True,Lumos,Dragon Heartstring,Pure-blood,999.0,Mathematics,Hufflepuff
+3090,8,4,3,8,4,4,9.0,8.0,False,Lumos,Phoenix Feather,Half-blood,338.0,Science,Hufflepuff
+3913,7,9,7,5,6,9,,,True,Protego,Unicorn Hair,Pure-blood,984.0,Music,Slytherin
+3994,10,2,6,6,9,4,7.0,2.0,False,Stupefy,Unicorn Hair,Half-blood,389.0,Music,Gryffindor
+3345,6,9,9,3,7,7,4.0,,False,Stupify,Dragon Heartstring,Pure-blood,598.0,Science,Slytherin
+3525,4,8,8,6,5,7,8.0,7.0,False,Stupefy,Dragon Heartstring,Half-blood,,Geography,Slytherin
+3482,8,2,4,9,8,4,6.0,10.0,False,Lumos,Unicorn Hair,Half-blood,838.0,Geography,Hufflepuff
+3540,7,3,8,7,8,4,7.0,4.0,True,Stupefy,Dragon Heartstring,Pure-blood,393.0,Music,Gryffindor
+3930,5,9,9,5,5,9,8.0,4.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,1970.0,Science,Slytherin
+3158,7,8,6,2,4,10,8.0,4.0,True,Lumos,Phoenix Feather,Pure-blood,891.0,Mathematics,Slytherin
+3712,7,4,3,9,8,4,9.0,9.0,False,Stupefy,Phoenix Feather,Half-blood,301.0,Art,Hufflepuff
+3923,7,5,10,4,6,9,8.0,4.0,True,Protego,Dragon Heartstring,Pure-blood,467.0,Art,Ravenclaw
+3308,5,4,10,4,6,6,9.0,,False,Stupefy,Dragon Heartstring,Half-blood,106.0,Geography,Ravenclaw
+3740,7,4,5,9,10,5,6.0,4.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,129.0,Art,Gryffindor
+3702,6,10,6,5,6,9,5.0,6.0,False,Lumos,Dragon Heartstring,Pure-blood,939.0,History,Slytherin
+4129,6,6,8,4,7,9,8.0,8.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,705.0,History,Ravenclaw
+4137,6,5,7,8,7,7,7.0,7.0,False,Expelliarmus,Phoenix Feather,Half-blood,,Science,Hufflepuff
+3488,8,2,3,8,6,5,5.0,,True,Protego,Dragon Heartstring,Muggle-born,234.0,History,Hufflepuff
+3747,9,2,4,8,10,4,7.0,4.0,True,Protego,Phoenix Feather,Pure-blood,459.0,Music,Gryffindor
+3472,10,4,4,8,10,4,,3.0,False,expeliarmus,Phoenix Feather,Half-blood,124.0,Geography,Gryffindor
+3663,10,2,4,7,10,3,7.0,2.0,True,Expelliarmus,Phoenix Feather,Pure-blood,492.0,Geography,Gryffindor
+3911,4,8,10,6,8,6,10.0,8.0,True,Expelliarmus,Dragon Heartstring,Pure-blood,,Mathematics,Ravenclaw
+4049,8,5,6,8,9,1,7.0,,True,Lumos,Dragon Heartstring,Half-blood,368.0,History,Gryffindor
+3084,6,2,3,9,7,5,5.0,9.0,False,Lumos,Dragon Heartstring,Muggle-born,215.0,History,Hufflepuff
+3105,3,9,5,5,7,7,5.0,4.0,False,Stupefy,Dragon Heartstring,Pure-blood,552.0,Music,Slytherin
+3413,6,6,5,8,5,5,8.0,10.0,False,Stupefy,Unicorn Hair,Muggle-born,398.0,Music,Hufflepuff
+3896,8,6,6,9,4,5,8.0,7.0,True,Protego,Phoenix Feather,Pure-blood,911.0,History,Hufflepuff
+3317,6,7,8,7,5,8,10.0,6.0,False,Stupefy,Dragon Heartstring,Pure-blood,609.0,Music,Ravenclaw
+4035,5,8,8,4,7,6,8.0,8.0,False,Expelliarmus,Unicorn Hair,Half-blood,184.0,Science,Ravenclaw
+4172,8,6,7,10,4,5,9.0,10.0,True,Expelliarmus,Unicorn Hair,Half-blood,892.0,Science,Hufflepuff
+3115,5,2,4,9,4,7,9.0,7.0,False,Lumos,Phoenix Feather,Half-blood,794.0,Music,Hufflepuff
+3927,5,5,3,9,5,8,8.0,10.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,679.0,Mathematics,Hufflepuff
+3698,8,6,7,5,10,5,5.0,3.0,True,Lumos,Phoenix Feather,Half-blood,65.0,Music,Gryffindor
+3176,8,3,7,9,9,2,8.0,2.0,True,Stupefy,Dragon Heartstring,Muggle-born,423.0,Music,Gryffindor
+3194,3,8,8,4,6,5,8.0,8.0,True,Stupefy,Unicorn Hair,Pure-blood,529.0,Mathematics,Ravenclaw
+3072,5,8,8,4,8,8,7.0,,False,Protego,Phoenix Feather,Half-blood,813.0,Mathematics,Slytherin
+3456,7,1,7,5,9,1,,4.0,False,Protego,Unicorn Hair,Half-blood,452.0,Mathematics,Gryffindor
+3499,8,6,3,10,6,7,5.0,7.0,False,Expelliarmus,Phoenix Feather,Muggle-born,592.0,Music,Hufflepuff
+3523,5,9,5,6,8,10,7.0,3.0,True,Stupefy,Dragon Heartstring,Pure-blood,1300.0,Music,Slytherin
+4068,6,10,8,3,8,9,7.0,6.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,1195.0,History,Slytherin
+4188,4,10,8,5,5,Unknown,5.0,7.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,1081.0,Art,Slytherin
+3368,4,4,8,4,7,8,8.0,7.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,280.0,Art,Ravenclaw
+3357,6,4,5,8,8,6,9.0,8.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,733.0,Geography,Hufflepuff
+3998,8,6,5,9,6,4,7.0,8.0,True,Expelliarmus,Unicorn Hair,Muggle-born,713.0,Science,Hufflepuff
+3912,6,7,8,4,9,9,8.0,4.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,200.0,Science,Ravenclaw
+3116,5,3,6,10,5,4,9.0,8.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,534.0,Science,Hufflepuff
+3375,7,6,5,5,9,4,7.0,2.0,True,Lumos,Unicorn Hair,Half-blood,321.0,Science,Gryffindor
+3672,5,4,8,5,9,5,8.0,8.0,False,Protego,Dragon Heartstring,Half-blood,,Mathematics,Ravenclaw
+3587,7,3,3,9,8,8,8.0,9.0,True,Protego,Dragon Heartstring,Pure-blood,496.0,Mathematics,Hufflepuff
+3343,5,4,5,9,7,7,6.0,10.0,False,Lumos,Unicorn Hair,Half-blood,,Art,Hufflepuff
+3595,6,8,8,8,7,8,,8.0,False,Protego,Unicorn Hair,Muggle-born,277.0,Science,Ravenclaw
+3177,7,5,10,8,8,9,8.0,8.0,False,Protego,Phoenix Feather,Pure-blood,245.0,Science,Ravenclaw
+4083,5,4,6,10,4,7,9.0,,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,380.0,Music,Hufflepuff
+3014,8,5,7,8,6,6,5.0,8.0,True,Stupefy,Phoenix Feather,Half-blood,367.0,Art,Hufflepuff
+3095,5,10,6,3,5,7,7.0,6.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,1423.0,Art,Slytherin
+3419,3,4,8,4,9,8,8.0,6.0,False,Expelliarmus,Unicorn Hair,Muggle-born,560.0,Art,Ravenclaw
+3784,6,7,8,6,7,9,10.0,5.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,644.0,History,Ravenclaw
+4060,5,6,4,10,6,7,7.0,10.0,False,Stupefy,Unicorn Hair,Muggle-born,662.0,Music,Hufflepuff
+3487,8,4,5,8,8,6,6.0,10.0,False,Lumos,Unicorn Hair,Muggle-born,341.0,Science,Hufflepuff
+3815,7,9,5,5,7,Unknown,4.0,4.0,False,Protego,Phoenix Feather,Pure-blood,1070.0,Art,Slytherin
+3097,5,5,3,8,5,4,8.0,10.0,True,protego,Phoenix Feather,Muggle-born,483.0,Science,Hufflepuff
+4006,6,2,6,9,4,7,5.0,,True,Lumos,Dragon Heartstring,Half-blood,937.0,Science,Hufflepuff
+3243,7,9,5,3,7,8,7.0,6.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,1696.0,Art,Slytherin
+3605,3,8,8,2,5,8,,6.0,True,Protego,Phoenix Feather,Pure-blood,1761.0,Mathematics,Slytherin
+3045,6,5,8,6,7,7,10.0,7.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,686.0,Music,Ravenclaw
+3553,7,5,5,8,8,Unknown,5.0,2.0,False,Lumos,Unicorn Hair,Muggle-born,410.0,Geography,Gryffindor
+3600,4,7,9,6,7,6,8.0,7.0,True,Expelliarmus,Dragon Heartstring,Pure-blood,313.0,Mathematics,Ravenclaw
+3240,8,1,8,8,10,2,,4.0,True,Protego,Unicorn Hair,Half-blood,65.0,Science,Gryffindor
+3352,6,8,6,2,7,10,8.0,4.0,True,Protego,Phoenix Feather,Pure-blood,765.0,History,Slytherin
+3213,6,2,6,9,4,4,7.0,7.0,False,Stupefy,Phoenix Feather,Pure-blood,865.0,Geography,Hufflepuff
+3401,4,8,8,6,6,8,8.0,7.0,True,Protego,Phoenix Feather,Pure-blood,1184.0,Mathematics,Slytherin
+3799,6,4,4,9,4,7,,7.0,False,Lumos,Phoenix Feather,Muggle-born,200.0,Science,Hufflepuff
+3267,5,8,5,2,7,8,7.0,4.0,True,Stupefy,Phoenix Feather,Pure-blood,1989.0,Geography,Slytherin
+3697,7,2,8,5,8,2,6.0,4.0,True,Stupefy,Phoenix Feather,Muggle-born,151.0,Geography,Gryffindor
+3620,3,9,5,2,5,9,6.0,6.0,True,Lumos,Dragon Heartstring,Pure-blood,1987.0,Music,Slytherin
+3232,6,6,4,9,7,7,8.0,10.0,False,Protego,Unicorn Hair,Half-blood,511.0,Mathematics,Hufflepuff
+3245,8,3,8,9,10,3,8.0,2.0,True,Lumos,Unicorn Hair,Half-blood,435.0,Mathematics,Gryffindor
+3367,5,10,5,6,4,8,5.0,6.0,False,Stupefy,Dragon Heartstring,Pure-blood,888.0,Geography,Slytherin
+3582,5,2,7,8,8,4,,9.0,False,Lumos,Phoenix Feather,Muggle-born,725.0,Geography,Hufflepuff
+3694,5,3,7,9,7,4,8.0,7.0,False,Protego,Dragon Heartstring,Half-blood,951.0,Music,Hufflepuff
+4055,5,6,4,8,5,6,8.0,9.0,True,Lumos,Phoenix Feather,Muggle-born,820.0,Art,Hufflepuff
+4167,6,5,8,5,7,5,10.0,4.0,True,Lumos,Phoenix Feather,Half-blood,365.0,Music,Ravenclaw
+3530,7,2,5,10,7,4,,10.0,False,Lumos,Phoenix Feather,Half-blood,746.0,Geography,Hufflepuff
+3541,6,10,6,5,6,10,6.0,5.0,True,Lumos,Dragon Heartstring,Pure-blood,1949.0,Art,Slytherin
+3313,6,10,5,2,7,7,6.0,3.0,True,Expelliarmus,Unicorn Hair,Half-blood,712.0,Music,Slytherin
+3274,5,3,5,8,7,7,7.0,10.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,525.0,Music,Hufflepuff
+3346,9,5,6,6,8,3,6.0,,False,Expelliarmus,Unicorn Hair,Half-blood,459.0,Science,Gryffindor
+3480,3,9,7,5,5,9,5.0,5.0,False,Lumos,Dragon Heartstring,Pure-blood,,History,Slytherin
+3311,4,8,8,4,4,8,6.0,5.0,False,Protego,Dragon Heartstring,Pure-blood,1053.0,Art,Slytherin
+3449,5,6,6,9,4,5,7.0,8.0,False,Expelliarmus,Unicorn Hair,Pure-blood,768.0,Art,Hufflepuff
+4019,4,3,7,10,4,8,6.0,8.0,False,Lumos,Unicorn Hair,Pure-blood,886.0,History,Hufflepuff
+4038,6,8,7,5,8,7,5.0,,True,expeliarmus,Dragon Heartstring,Pure-blood,1859.0,History,Slytherin
+3981,6,7,8,8,9,8,8.0,6.0,False,Expelliarmus,Dragon Heartstring,Half-blood,82362.0,Art,Ravenclaw
+3662,4,5,8,4,5,6,8.0,6.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,,Music,Ravenclaw
+3210,4,8,5,6,5,10,4.0,4.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,856.0,Science,Slytherin
+3536,5,7,8,8,8,5,,8.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,243.0,Mathematics,Ravenclaw
+3242,5,5,7,10,5,4,8.0,7.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,938.0,Music,Hufflepuff
+3124,5,6,8,7,5,6,8.0,5.0,False,protego,Unicorn Hair,Muggle-born,552.0,Mathematics,Ravenclaw
+3099,8,5,3,9,4,7,8.0,9.0,False,Expelliarmus,Unicorn Hair,Half-blood,,Mathematics,Hufflepuff
+3475,8,6,8,9,8,2,6.0,,True,Wingardium Leviosa,Phoenix Feather,Muggle-born,498.0,Geography,Gryffindor
+3426,6,6,5,10,4,5,8.0,8.0,False,Lumos,Dragon Heartstring,Muggle-born,429.0,History,Hufflepuff
+3538,4,9,9,6,7,10,,3.0,False,Expelliarmus,Phoenix Feather,Pure-blood,1233.0,History,Slytherin
+3279,4,8,10,6,7,7,9.0,4.0,False,Protego,Phoenix Feather,Muggle-born,494.0,Science,Ravenclaw
+3935,8,4,4,9,7,3,6.0,2.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,,Art,Gryffindor
+3655,4,5,9,7,6,6,10.0,4.0,False,Lumos,Dragon Heartstring,Half-blood,627.0,Geography,Ravenclaw
+4152,10,5,8,7,9,1,7.0,6.0,True,Expelliarmus,Unicorn Hair,Muggle-born,,Music,Gryffindor
+4143,6,10,8,2,8,10,5.0,4.0,False,Lumos,Unicorn Hair,Pure-blood,531.0,Music,Slytherin
+3638,9,1,4,6,7,2,7.0,4.0,True,Lumos,Dragon Heartstring,Pure-blood,257.0,Mathematics,Gryffindor
+4061,3,5,9,8,8,7,,4.0,False,Stupefy,Phoenix Feather,Half-blood,155.0,Mathematics,Ravenclaw
+3821,7,6,5,8,6,8,7.0,8.0,True,Lumos,Phoenix Feather,Half-blood,708.0,Music,Hufflepuff
+3333,7,5,10,8,6,7,10.0,5.0,False,Stupify,Dragon Heartstring,Half-blood,369.0,History,Ravenclaw
+3985,9,3,4,8,8,1,,4.0,False,Lumos,Phoenix Feather,Muggle-born,,Music,Gryffindor
+3082,3,8,9,4,7,5,,5.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,259.0,History,Ravenclaw
+3063,6,6,10,7,7,6,9.0,6.0,False,Stupefy,Phoenix Feather,Pure-blood,588.0,Geography,Ravenclaw
+3103,7,2,8,7,10,5,7.0,3.0,True,Lumos,Dragon Heartstring,Pure-blood,,Geography,Gryffindor
+3743,6,10,9,5,7,9,7.0,5.0,True,Protego,Dragon Heartstring,Pure-blood,771.0,Art,Slytherin
+3590,6,8,9,4,7,5,,8.0,False,Stupefy,Phoenix Feather,Muggle-born,433.0,History,Ravenclaw
+3732,7,4,6,6,7,1,6.0,6.0,True,Stupefy,Phoenix Feather,Half-blood,223.0,Science,Gryffindor
+3723,3,10,5,5,4,7,6.0,7.0,True,Expelliarmus,Unicorn Hair,Half-blood,,History,Slytherin
+3755,7,1,7,6,8,2,5.0,,True,Expelliarmus,Dragon Heartstring,Muggle-born,236.0,Mathematics,Gryffindor
+3230,9,1,5,6,10,3,5.0,5.0,False,Expelliarmus,Phoenix Feather,Half-blood,423.0,Geography,Gryffindor
+3442,6,2,3,9,6,8,8.0,8.0,False,Stupefy,Unicorn Hair,Muggle-born,356.0,Art,Hufflepuff
+3303,8,6,7,5,9,1,6.0,2.0,True,Expelliarmus,Phoenix Feather,Pure-blood,96.0,Science,Gryffindor
+3877,8,6,4,9,5,5,5.0,7.0,False,Stupefy,Phoenix Feather,Muggle-born,99368.0,Music,Hufflepuff
+3639,6,8,9,8,9,9,9.0,8.0,False,Expelliarmus,Dragon Heartstring,Half-blood,388.0,Art,Ravenclaw
+3790,9,5,4,5,10,5,5.0,4.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,339.0,Science,Gryffindor
+3358,8,5,7,8,8,5,8.0,3.0,True,Wingardium Leviosa,Unicorn Hair,Pure-blood,355.0,Geography,Gryffindor
+4085,4,8,7,4,8,10,8.0,,True,Wingardium Leviosa,Unicorn Hair,Pure-blood,1129.0,History,Slytherin
+3822,6,6,8,4,8,7,9.0,6.0,False,Protego,Phoenix Feather,Pure-blood,306.0,History,Ravenclaw
+3370,4,5,6,9,8,8,8.0,7.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,555.0,Geography,Hufflepuff
+4020,3,8,7,2,5,10,4.0,3.0,False,Lumos,Phoenix Feather,Pure-blood,1293.0,Mathematics,Slytherin
+3387,4,5,10,7,9,5,,,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,661.0,Music,Ravenclaw
+3016,7,5,8,8,6,6,8.0,7.0,False,Expelliarmus,Phoenix Feather,Pure-blood,,Art,Ravenclaw
+4056,6,6,7,9,6,7,9.0,8.0,True,Wingardium Leviosa,Unicorn Hair,Pure-blood,,Music,Hufflepuff
+3506,6,2,4,8,4,6,6.0,7.0,False,Protego,Dragon Heartstring,Half-blood,845.0,Art,Hufflepuff
+3942,3,9,7,6,8,7,8.0,4.0,False,Protego,Unicorn Hair,Pure-blood,1203.0,Science,Slytherin
+3410,7,3,4,7,8,5,6.0,6.0,True,Expelliarmus,Phoenix Feather,Half-blood,,Geography,Gryffindor
+3926,3,7,10,5,5,8,9.0,7.0,False,protego,Dragon Heartstring,Half-blood,388.0,Art,Ravenclaw
+3533,4,5,10,7,7,6,8.0,5.0,True,Stupify,Dragon Heartstring,Half-blood,310.0,Mathematics,Ravenclaw
+3984,4,4,7,8,8,4,6.0,8.0,False,Expelliarmus,Phoenix Feather,Pure-blood,358.0,Music,Hufflepuff
+3832,7,6,4,6,9,5,,3.0,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,422.0,History,Gryffindor
+3031,7,5,8,4,8,7,8.0,4.0,False,Stupefy,Dragon Heartstring,Pure-blood,543.0,Science,Ravenclaw
+3188,5,4,3,10,7,7,9.0,10.0,False,Lumos,Phoenix Feather,Half-blood,890.0,Geography,Hufflepuff
+3057,3,9,6,6,4,9,5.0,6.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,1240.0,Mathematics,Slytherin
+4180,4,10,9,6,7,9,4.0,3.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,1601.0,Art,Slytherin
+4108,3,8,7,4,8,9,5.0,,False,Wingardium Leviosa,Phoenix Feather,Half-blood,561.0,History,Slytherin
+4010,7,3,5,8,7,4,6.0,10.0,False,Protego,Dragon Heartstring,Pure-blood,535.0,History,Hufflepuff
+3041,7,9,7,4,8,9,6.0,6.0,True,Lumos,Dragon Heartstring,Pure-blood,765.0,Mathematics,Slytherin
+3835,6,4,6,9,8,Unknown,,10.0,False,Protego,Phoenix Feather,Half-blood,661.0,History,Hufflepuff
+3167,8,6,7,8,10,3,7.0,4.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,,History,Gryffindor
+4178,7,7,8,8,9,6,8.0,4.0,False,Stupefy,Phoenix Feather,Pure-blood,697.0,Art,Ravenclaw
+3026,10,3,7,8,10,5,8.0,5.0,False,Protego,Dragon Heartstring,Pure-blood,252.0,Music,Gryffindor
+4114,7,9,7,2,5,7,4.0,5.0,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,1028.0,Mathematics,Slytherin
+3181,6,2,5,9,8,7,9.0,10.0,False,Stupefy,Unicorn Hair,Half-blood,624.0,History,Hufflepuff
+3629,6,7,8,8,6,5,,6.0,False,Stupefy,Dragon Heartstring,Half-blood,271.0,Geography,Ravenclaw
+3967,5,8,7,4,5,7,5.0,3.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,,Art,Slytherin
+3579,4,6,8,4,6,6,9.0,7.0,False,Stupefy,Dragon Heartstring,Pure-blood,434.0,Geography,Ravenclaw
+3013,6,8,9,4,8,8,8.0,7.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,1042.0,Art,Slytherin
+4040,5,7,10,5,8,6,10.0,4.0,False,Expelliarmus,Phoenix Feather,Half-blood,302.0,Music,Ravenclaw
+3704,5,9,7,5,5,9,8.0,5.0,False,Expelliarmus,Phoenix Feather,Pure-blood,1248.0,History,Slytherin
+3038,3,6,10,6,6,5,8.0,7.0,False,Stupefy,Dragon Heartstring,Half-blood,636.0,Mathematics,Ravenclaw
+3584,9,3,6,9,10,3,5.0,2.0,True,Stupefy,Unicorn Hair,Pure-blood,279.0,Geography,Gryffindor
+4032,6,8,5,2,7,10,6.0,6.0,True,Lumos,Phoenix Feather,Pure-blood,538.0,History,Slytherin
+3091,8,2,7,10,8,6,5.0,9.0,True,Expelliarmus,Unicorn Hair,Muggle-born,964.0,Mathematics,Hufflepuff
+3254,5,10,5,4,5,8,4.0,3.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,1005.0,Geography,Slytherin
+4122,6,10,8,5,6,7,5.0,6.0,False,Lumos,Phoenix Feather,Pure-blood,1322.0,Science,Slytherin
+4189,6,10,7,3,5,7,4.0,4.0,False,Protego,Phoenix Feather,Pure-blood,1503.0,Mathematics,Slytherin
+3918,6,8,10,5,5,7,9.0,4.0,False,Expelliarmus,Unicorn Hair,Muggle-born,263.0,History,Ravenclaw
+3149,3,6,10,4,6,8,,,False,Stupefy,Unicorn Hair,Pure-blood,730.0,Geography,Ravenclaw
+3388,6,6,8,7,7,6,8.0,8.0,False,Expelliarmus,Unicorn Hair,Half-blood,169.0,History,Ravenclaw
+3463,10,5,5,8,10,5,5.0,4.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,96.0,Music,Gryffindor
+3127,7,3,8,6,9,2,,3.0,True,Stupefy,Dragon Heartstring,Muggle-born,167.0,Geography,Gryffindor
+3453,7,5,9,5,8,7,,4.0,False,Expelliarmus,Dragon Heartstring,Muggle-born,651.0,Mathematics,Ravenclaw
+3146,7,8,9,7,5,6,8.0,4.0,False,Lumos,Dragon Heartstring,Half-blood,629.0,Mathematics,Ravenclaw
+3025,4,9,8,6,4,9,8.0,5.0,True,Protego,Unicorn Hair,Half-blood,1772.0,Music,Slytherin
+3285,7,6,10,7,5,5,9.0,6.0,False,Protego,Phoenix Feather,Muggle-born,405.0,History,Ravenclaw
+3950,7,5,6,9,8,5,9.0,9.0,False,Lumos,Dragon Heartstring,Muggle-born,899.0,Science,Hufflepuff
+3384,3,5,10,4,5,6,9.0,4.0,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,111.0,Mathematics,Ravenclaw
+4157,10,4,4,8,7,2,7.0,4.0,True,Expelliarmus,Unicorn Hair,Half-blood,380.0,Music,Gryffindor
+3486,8,6,5,10,5,8,6.0,8.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,454.0,History,Hufflepuff
+4023,8,6,8,7,7,4,8.0,6.0,False,Stupify,Phoenix Feather,Muggle-born,234.0,History,Gryffindor
+3952,5,5,8,4,8,8,10.0,7.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,745.0,Music,Ravenclaw
+3640,5,6,4,8,8,5,,7.0,True,Protego,Phoenix Feather,Pure-blood,777.0,Music,Hufflepuff
+4039,10,4,5,8,8,4,7.0,2.0,True,Wingardium Leviosa,Phoenix Feather,Muggle-born,117.0,History,Gryffindor
+4042,7,5,10,6,9,Unknown,9.0,4.0,False,Stupefy,Unicorn Hair,Half-blood,178.0,Music,Ravenclaw
+3326,7,6,10,7,8,7,9.0,8.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,192.0,Music,Ravenclaw
+3949,9,1,7,6,10,1,7.0,6.0,True,Protego,Phoenix Feather,Pure-blood,455.0,Music,Gryffindor
+3892,7,5,6,9,7,3,8.0,3.0,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,251.0,Mathematics,Gryffindor
+3816,7,5,6,8,8,5,9.0,7.0,False,Protego,Unicorn Hair,Half-blood,886.0,Music,Hufflepuff
+3459,6,5,7,8,8,5,5.0,8.0,True,Lumos,Dragon Heartstring,Half-blood,259.0,Science,Hufflepuff
+3249,7,10,6,3,7,8,,,False,Expelliarmus,Unicorn Hair,Pure-blood,873.0,Music,Slytherin
+3152,3,9,8,6,4,7,5.0,6.0,False,Protego,Phoenix Feather,Pure-blood,565.0,Science,Slytherin
+3760,7,4,8,5,10,2,5.0,4.0,False,Expelliarmus,Dragon Heartstring,Half-blood,62.0,Science,Gryffindor
+3535,6,4,8,7,9,8,,6.0,False,Lumos,Unicorn Hair,Pure-blood,414.0,Geography,Ravenclaw
+4141,3,4,9,6,9,5,8.0,6.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,458.0,Music,Ravenclaw
+4059,4,9,5,2,4,7,8.0,7.0,False,Protego,Phoenix Feather,Half-blood,,Music,Slytherin
+3092,7,2,4,5,8,1,5.0,,False,Protego,Dragon Heartstring,Half-blood,273.0,History,Gryffindor
+3508,8,5,4,8,8,4,9.0,8.0,False,Lumos,Phoenix Feather,Muggle-born,956.0,Mathematics,Hufflepuff
+3003,4,5,7,8,7,8,5.0,7.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,690.0,Art,Hufflepuff
+3566,5,9,5,2,8,10,6.0,5.0,True,Expelliarmus,Phoenix Feather,Half-blood,1729.0,Science,Slytherin
+3329,4,9,7,6,4,8,7.0,6.0,False,expeliarmus,Phoenix Feather,Pure-blood,566.0,Geography,Slytherin
+3853,10,6,7,9,9,1,6.0,4.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,259.0,Mathematics,Gryffindor
+4119,6,6,9,5,8,5,8.0,,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,147.0,Science,Ravenclaw
+3128,8,6,5,6,8,1,6.0,6.0,True,Lumos,Dragon Heartstring,Muggle-born,95.0,Geography,Gryffindor
+3012,6,6,7,10,4,5,8.0,7.0,False,Lumos,Phoenix Feather,Pure-blood,451.0,History,Hufflepuff
+3753,4,3,7,8,5,4,7.0,9.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,438.0,Art,Hufflepuff
+3921,6,4,6,10,6,4,6.0,8.0,True,Lumos,Unicorn Hair,Muggle-born,458.0,Music,Hufflepuff
+3653,3,10,6,3,5,10,5.0,3.0,True,protego,Unicorn Hair,Pure-blood,1240.0,Art,Slytherin
+3409,5,6,9,7,9,5,,4.0,False,Stupefy,Dragon Heartstring,Muggle-born,,Art,Ravenclaw
+4079,3,9,6,4,5,7,7.0,5.0,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,1400.0,Science,Slytherin
+3489,4,5,6,10,6,4,8.0,8.0,True,Wingardium Leviosa,Dragon Heartstring,Muggle-born,372.0,History,Hufflepuff
+4071,6,5,8,8,5,9,,,False,Protego,Unicorn Hair,Half-blood,104.0,History,Ravenclaw
+3700,6,3,3,9,6,4,6.0,10.0,False,Lumos,Unicorn Hair,Half-blood,943.0,Science,Hufflepuff
+3278,9,6,8,7,9,5,5.0,6.0,False,protego,Phoenix Feather,Muggle-born,163.0,Geography,Gryffindor
+3140,8,2,6,9,7,Unknown,8.0,2.0,False,Expelliarmus,Phoenix Feather,Muggle-born,,Mathematics,Gryffindor
+3301,6,10,6,4,7,10,5.0,6.0,False,Lumos,Phoenix Feather,Half-blood,787.0,Mathematics,Slytherin
+3029,4,2,7,8,8,4,6.0,10.0,False,Lumos,Unicorn Hair,Muggle-born,668.0,Art,Hufflepuff
+3973,3,9,5,6,4,10,5.0,6.0,False,Lumos,Unicorn Hair,Pure-blood,1755.0,Geography,Slytherin
+3975,6,9,9,4,8,8,4.0,6.0,True,Stupify,Dragon Heartstring,Half-blood,929.0,Music,Slytherin
+3474,3,8,10,7,5,6,,7.0,False,Expelliarmus,Dragon Heartstring,Half-blood,352.0,Geography,Ravenclaw
+4165,8,3,7,9,7,5,5.0,6.0,False,Stupefy,Phoenix Feather,Muggle-born,146.0,Mathematics,Gryffindor
+3220,5,8,9,4,7,8,8.0,,False,Expelliarmus,Phoenix Feather,Half-blood,201.0,Science,Ravenclaw
+3490,4,6,6,10,4,5,9.0,9.0,False,Protego,Unicorn Hair,Pure-blood,,Geography,Hufflepuff
+3613,4,9,6,6,7,10,8.0,3.0,False,Lumos,Dragon Heartstring,Pure-blood,1768.0,Music,Slytherin
+4053,4,5,7,8,5,8,6.0,10.0,False,Stupefy,Unicorn Hair,Pure-blood,216.0,Mathematics,Hufflepuff
+3678,6,5,3,8,5,5,9.0,10.0,False,Lumos,Phoenix Feather,Muggle-born,352.0,Science,Hufflepuff
+3881,4,7,8,8,7,7,8.0,5.0,True,Lumos,Phoenix Feather,Pure-blood,487.0,History,Ravenclaw
+3264,7,2,4,8,8,2,7.0,4.0,False,Stupefy,Phoenix Feather,Pure-blood,314.0,Music,Gryffindor
+4013,9,6,5,5,8,5,5.0,5.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,253.0,History,Gryffindor
+4001,4,3,4,8,6,7,6.0,7.0,False,Protego,Phoenix Feather,Half-blood,352.0,Geography,Hufflepuff
+4093,3,10,5,5,8,9,,4.0,False,Protego,Unicorn Hair,Half-blood,1682.0,History,Slytherin
+3997,10,3,7,5,7,5,7.0,4.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,192.0,Art,Gryffindor
+3148,5,8,9,6,7,9,10.0,4.0,True,Stupefy,Unicorn Hair,Half-blood,569.0,History,Ravenclaw
+3051,9,1,5,5,7,3,5.0,4.0,True,Lumos,Phoenix Feather,Pure-blood,377.0,Geography,Gryffindor
+3336,4,9,9,3,5,8,,7.0,True,Protego,Unicorn Hair,Pure-blood,836.0,Geography,Slytherin
+3208,4,6,9,6,8,7,10.0,8.0,False,Lumos,Phoenix Feather,Half-blood,305.0,History,Ravenclaw
+3876,8,4,5,8,8,1,6.0,6.0,True,Stupefy,Unicorn Hair,Half-blood,359.0,Music,Gryffindor
+3342,3,5,9,7,5,5,10.0,8.0,False,Expelliarmus,Unicorn Hair,Pure-blood,663.0,Geography,Ravenclaw
+3040,3,10,9,2,5,9,5.0,7.0,False,Expelliarmus,Phoenix Feather,Pure-blood,1211.0,Mathematics,Slytherin
+4110,4,8,10,4,8,8,9.0,7.0,False,Expelliarmus,Dragon Heartstring,Half-blood,219.0,Art,Ravenclaw
+3184,8,3,6,7,9,4,7.0,4.0,False,Stupefy,Dragon Heartstring,Pure-blood,226.0,Science,Gryffindor
+3856,6,2,6,8,4,7,6.0,7.0,False,Stupify,Dragon Heartstring,Muggle-born,379.0,Music,Hufflepuff
+4030,10,6,4,5,10,2,6.0,2.0,False,Lumos,Dragon Heartstring,Pure-blood,203.0,Mathematics,Gryffindor
+3715,6,3,6,8,7,7,8.0,8.0,True,Expelliarmus,Dragon Heartstring,Muggle-born,906.0,Music,Hufflepuff
+3096,4,3,3,10,7,4,7.0,9.0,False,Lumos,Unicorn Hair,Muggle-born,789.0,Music,Hufflepuff
+3562,7,3,6,9,4,6,5.0,10.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,988.0,Mathematics,Hufflepuff
+3585,5,10,7,2,5,7,4.0,,False,Protego,Phoenix Feather,Half-blood,1073.0,Science,Slytherin
+3002,8,4,8,7,8,4,6.0,4.0,True,Expelliarmus,Dragon Heartstring,Half-blood,141.0,Music,Gryffindor
+4072,6,8,5,3,5,8,8.0,6.0,True,Expelliarmus,Phoenix Feather,Pure-blood,1035.0,Science,Slytherin
+3263,9,5,6,7,10,3,8.0,,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,316.0,Geography,Gryffindor
+3850,3,7,9,8,6,7,10.0,6.0,False,Stupify,Unicorn Hair,Muggle-born,,Geography,Ravenclaw
+3227,6,9,9,6,7,8,7.0,4.0,True,Stupefy,Phoenix Feather,Pure-blood,1759.0,Mathematics,Slytherin
+4197,4,9,7,4,8,7,4.0,4.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,,Geography,Slytherin
+3106,8,3,4,6,7,1,8.0,4.0,True,Protego,Dragon Heartstring,Half-blood,239.0,Music,Gryffindor
+3834,5,8,9,4,6,8,8.0,8.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,334.0,History,Ravenclaw
+3550,7,4,7,9,8,2,5.0,4.0,True,protego,Phoenix Feather,Half-blood,422.0,Music,Gryffindor
+3293,5,8,8,4,8,6,10.0,6.0,True,Wingardium Leviosa,Unicorn Hair,Muggle-born,681.0,Art,Ravenclaw
+3199,5,10,7,3,6,7,,6.0,True,Expelliarmus,Unicorn Hair,Pure-blood,1912.0,Geography,Slytherin
+3363,7,8,9,3,7,8,4.0,3.0,False,Stupify,Dragon Heartstring,Pure-blood,1054.0,Art,Slytherin
+3588,3,4,10,5,6,5,9.0,5.0,False,Stupefy,Unicorn Hair,Half-blood,577.0,History,Ravenclaw
+3718,10,2,8,8,7,4,7.0,2.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,333.0,Art,Gryffindor
+3560,10,4,6,8,7,3,5.0,6.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,,History,Gryffindor
+3004,7,5,5,7,7,3,5.0,3.0,False,Stupefy,Unicorn Hair,Half-blood,219.0,History,Gryffindor
+3839,3,8,9,7,5,8,,6.0,False,protego,Dragon Heartstring,Muggle-born,290.0,History,Ravenclaw
+3173,3,7,8,6,5,5,10.0,8.0,False,Lumos,Unicorn Hair,Half-blood,401.0,Art,Ravenclaw
+3201,9,5,4,9,10,4,8.0,3.0,False,Lumos,Unicorn Hair,Half-blood,61.0,Science,Gryffindor
+3382,7,8,10,8,5,8,8.0,8.0,True,protego,Unicorn Hair,Pure-blood,325.0,Science,Ravenclaw
+3070,4,7,8,7,8,6,10.0,8.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,618.0,Art,Ravenclaw
+3372,6,3,6,10,8,5,9.0,10.0,False,expeliarmus,Unicorn Hair,Half-blood,476.0,History,Hufflepuff
+3556,4,4,4,8,7,6,,8.0,False,Lumos,Unicorn Hair,Muggle-born,275.0,Music,Hufflepuff
+4016,10,5,5,6,9,4,7.0,5.0,True,Lumos,Phoenix Feather,Half-blood,217.0,Art,Gryffindor
+3397,10,3,5,9,9,5,7.0,5.0,True,Protego,Phoenix Feather,Half-blood,300.0,Mathematics,Gryffindor
+3670,10,3,5,5,9,2,5.0,3.0,False,Protego,Unicorn Hair,Pure-blood,163.0,Geography,Gryffindor
+3010,7,2,5,9,7,6,9.0,8.0,True,Protego,Dragon Heartstring,Muggle-born,381.0,Geography,Hufflepuff
+3899,4,10,8,5,6,9,7.0,3.0,True,Lumos,Phoenix Feather,Half-blood,714.0,History,Slytherin
+3351,7,8,7,6,7,Unknown,,6.0,True,Lumos,Phoenix Feather,Pure-blood,1252.0,Mathematics,Slytherin
+3687,5,5,10,4,7,9,8.0,4.0,True,Lumos,Unicorn Hair,Pure-blood,616.0,Art,Ravenclaw
+3906,7,9,5,3,8,8,8.0,5.0,False,Protego,Unicorn Hair,Half-blood,942.0,Geography,Slytherin
+3066,6,10,7,2,5,7,,5.0,False,Expelliarmus,Phoenix Feather,Half-blood,1240.0,Geography,Slytherin
+3307,9,6,5,9,9,5,,5.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,205.0,Science,Gryffindor
+3675,6,9,8,3,5,8,6.0,5.0,True,Lumos,Phoenix Feather,Pure-blood,563.0,Art,Slytherin
+3989,7,1,6,5,8,2,7.0,6.0,False,protego,Phoenix Feather,Pure-blood,75.0,History,Gryffindor
+3974,7,2,3,9,4,8,6.0,,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,556.0,Music,Hufflepuff
+3750,6,6,3,10,4,8,8.0,8.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,824.0,Science,Hufflepuff
+3361,7,6,8,4,7,9,8.0,6.0,False,Lumos,Phoenix Feather,Half-blood,293.0,Mathematics,Ravenclaw
+3752,4,5,10,7,5,9,10.0,6.0,False,Expelliarmus,Unicorn Hair,Half-blood,317.0,History,Ravenclaw
+3341,4,8,7,4,5,7,,4.0,False,Protego,Phoenix Feather,Pure-blood,1590.0,Mathematics,Slytherin
+3452,7,9,6,2,5,10,7.0,7.0,False,Expelliarmus,Phoenix Feather,Pure-blood,1935.0,Art,Slytherin
+3284,3,8,9,4,4,10,,5.0,True,Wingardium Leviosa,Unicorn Hair,Pure-blood,1554.0,Art,Slytherin
+3920,4,4,10,7,9,6,10.0,6.0,False,Lumos,Unicorn Hair,Pure-blood,322.0,Art,Ravenclaw
+3448,7,5,5,10,7,7,6.0,10.0,False,Protego,Dragon Heartstring,Pure-blood,984.0,History,Hufflepuff
+3156,8,6,5,8,5,6,5.0,8.0,True,expeliarmus,Unicorn Hair,Muggle-born,,History,Hufflepuff
+3074,8,5,8,7,10,2,5.0,2.0,True,Lumos,Phoenix Feather,Muggle-born,456.0,Science,Gryffindor
+3934,5,9,9,6,5,9,8.0,3.0,False,Stupify,Unicorn Hair,Pure-blood,1051.0,Science,Slytherin
+3159,8,2,3,10,7,5,7.0,,False,protego,Phoenix Feather,Pure-blood,784.0,History,Hufflepuff
+3175,4,8,7,6,4,7,8.0,6.0,True,expeliarmus,Dragon Heartstring,Pure-blood,1037.0,Music,Slytherin
+3558,6,2,7,9,6,6,7.0,8.0,False,Lumos,Phoenix Feather,Half-blood,381.0,Art,Hufflepuff
+4046,6,4,8,4,7,7,10.0,7.0,False,Expelliarmus,Dragon Heartstring,Muggle-born,126.0,Art,Ravenclaw
+3416,8,6,7,7,8,3,7.0,3.0,True,Lumos,Dragon Heartstring,Pure-blood,215.0,Science,Gryffindor
+3940,7,9,5,3,4,7,4.0,5.0,False,Protego,Phoenix Feather,Half-blood,,Music,Slytherin
+3476,4,5,9,8,6,8,10.0,4.0,False,Stupefy,Phoenix Feather,Muggle-born,178.0,Mathematics,Ravenclaw
+3793,4,8,9,5,4,9,7.0,7.0,True,Expelliarmus,Unicorn Hair,Pure-blood,803.0,Music,Slytherin
+3844,7,1,4,8,10,5,6.0,,True,Lumos,Dragon Heartstring,Pure-blood,494.0,Art,Gryffindor
+3610,3,8,7,6,6,10,7.0,4.0,False,Stupify,Dragon Heartstring,Pure-blood,1924.0,History,Slytherin
+3684,7,10,9,5,7,8,,4.0,True,Lumos,Phoenix Feather,Pure-blood,1620.0,Art,Slytherin
+3898,6,9,9,4,4,7,7.0,6.0,True,Protego,Unicorn Hair,Pure-blood,1252.0,Music,Slytherin
+3745,6,10,8,4,7,7,6.0,5.0,False,Lumos,Unicorn Hair,Pure-blood,,Science,Slytherin
+3135,8,6,4,8,6,4,7.0,8.0,False,Expelliarmus,Phoenix Feather,Half-blood,886.0,Geography,Hufflepuff
+3657,6,7,10,4,6,5,8.0,,False,Expelliarmus,Phoenix Feather,Half-blood,795.0,Mathematics,Ravenclaw
+4031,5,10,8,6,4,8,5.0,6.0,True,Expelliarmus,Phoenix Feather,Pure-blood,1962.0,History,Slytherin
+3071,4,9,7,4,8,10,8.0,6.0,False,expeliarmus,Phoenix Feather,Pure-blood,1165.0,Geography,Slytherin
+3117,3,8,6,6,5,8,7.0,7.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,806.0,History,Slytherin
+3171,7,2,5,7,9,1,7.0,,True,expeliarmus,Unicorn Hair,Muggle-born,274.0,Geography,Gryffindor
+3160,3,9,5,5,8,8,,5.0,False,Expelliarmus,Phoenix Feather,Half-blood,1982.0,Science,Slytherin
+3443,10,5,7,9,9,2,6.0,,True,Stupefy,Dragon Heartstring,Pure-blood,396.0,History,Gryffindor
+4008,4,6,9,8,5,5,10.0,7.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,385.0,Science,Ravenclaw
+3830,4,10,7,3,5,7,6.0,5.0,False,Lumos,Dragon Heartstring,Half-blood,1263.0,History,Slytherin
+3276,6,7,10,5,8,6,10.0,4.0,False,Stupefy,Unicorn Hair,Half-blood,491.0,Science,Ravenclaw
+4124,6,10,5,2,7,9,7.0,4.0,False,Expelliarmus,Phoenix Feather,Pure-blood,1565.0,Art,Slytherin
+3609,5,9,8,5,7,9,4.0,7.0,True,Stupefy,Dragon Heartstring,Half-blood,1731.0,History,Slytherin
+3727,5,4,9,7,7,9,9.0,8.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,377.0,Music,Ravenclaw
+4099,4,7,10,5,5,7,10.0,4.0,True,Protego,Unicorn Hair,Half-blood,,Art,Ravenclaw
+4021,8,3,5,8,8,5,9.0,8.0,False,Lumos,Phoenix Feather,Half-blood,801.0,Music,Hufflepuff
+3878,6,9,6,4,8,7,5.0,6.0,True,Stupefy,Dragon Heartstring,Pure-blood,1900.0,Art,Slytherin
+3407,7,5,3,8,6,8,8.0,7.0,True,Lumos,Dragon Heartstring,Half-blood,,Art,Hufflepuff
+3068,7,10,8,6,8,8,5.0,5.0,True,Protego,Dragon Heartstring,Pure-blood,1700.0,History,Slytherin
+3018,4,5,9,7,9,5,9.0,8.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,181.0,Mathematics,Ravenclaw
+3524,7,8,5,4,5,7,5.0,7.0,True,Lumos,Phoenix Feather,Half-blood,960.0,Science,Slytherin
+4125,6,10,5,2,7,9,6.0,7.0,True,Expelliarmus,Phoenix Feather,Pure-blood,,Music,Slytherin
+4022,6,5,4,8,4,5,6.0,8.0,False,Lumos,Unicorn Hair,Half-blood,767.0,Science,Hufflepuff
+3951,4,2,6,9,8,7,9.0,10.0,True,Lumos,Phoenix Feather,Muggle-born,,Science,Hufflepuff
+3182,7,4,6,9,4,7,9.0,9.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,828.0,Science,Hufflepuff
+3469,4,4,9,6,5,8,10.0,5.0,False,Lumos,Dragon Heartstring,Pure-blood,537.0,Science,Ravenclaw
+4036,5,10,6,6,7,7,8.0,6.0,False,Stupefy,Phoenix Feather,Pure-blood,1757.0,Mathematics,Slytherin
+3432,10,6,8,7,8,5,6.0,2.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,68.0,Geography,Gryffindor
+4086,9,1,5,9,10,5,6.0,2.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,92.0,Art,Gryffindor
+3936,3,6,8,5,6,9,,6.0,False,Expelliarmus,Unicorn Hair,Half-blood,230.0,History,Ravenclaw
+4090,4,9,8,5,8,7,4.0,,False,Stupefy,Unicorn Hair,Pure-blood,1639.0,Science,Slytherin
+3129,6,6,5,10,8,6,7.0,9.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,284.0,Science,Hufflepuff
+3860,3,10,8,4,7,10,6.0,3.0,False,Lumos,Dragon Heartstring,Pure-blood,1292.0,History,Slytherin
+3708,8,6,5,9,8,1,5.0,3.0,True,Protego,Unicorn Hair,Pure-blood,95.0,Geography,Gryffindor
+4080,5,5,8,6,5,7,10.0,8.0,False,Lumos,Unicorn Hair,Muggle-born,440.0,Art,Ravenclaw
+3141,4,6,5,10,8,7,9.0,8.0,True,Lumos,Unicorn Hair,Half-blood,251.0,Mathematics,Hufflepuff
+3664,4,10,9,5,5,10,5.0,,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,1156.0,Music,Slytherin
+3895,6,9,5,6,6,10,4.0,4.0,False,Lumos,Unicorn Hair,Half-blood,1408.0,Mathematics,Slytherin
+3058,10,6,8,5,7,5,8.0,4.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,71.0,History,Gryffindor
+3325,5,7,10,5,8,9,8.0,6.0,False,Stupefy,Unicorn Hair,Pure-blood,147.0,Mathematics,Ravenclaw
+3300,8,2,3,10,6,6,5.0,,False,Protego,Unicorn Hair,Pure-blood,899.0,Geography,Hufflepuff
+4144,3,8,9,4,4,8,5.0,3.0,True,Expelliarmus,Unicorn Hair,Pure-blood,963.0,Geography,Slytherin
+3324,7,8,10,8,8,8,10.0,8.0,True,protego,Unicorn Hair,Half-blood,247.0,Geography,Ravenclaw
+3406,4,5,10,6,5,6,10.0,8.0,False,Lumos,Phoenix Feather,Half-blood,,Mathematics,Ravenclaw
+3554,4,5,8,8,7,9,8.0,8.0,False,Protego,Unicorn Hair,Half-blood,100.0,Art,Ravenclaw
+3366,6,4,7,9,6,4,8.0,9.0,False,Protego,Phoenix Feather,Muggle-born,297.0,Music,Hufflepuff
+3178,9,6,4,5,10,4,8.0,,True,Lumos,Unicorn Hair,Half-blood,253.0,Mathematics,Gryffindor
+3735,5,3,5,8,5,7,5.0,7.0,False,Expelliarmus,Dragon Heartstring,Half-blood,,Mathematics,Hufflepuff
+3161,9,6,7,6,9,2,8.0,2.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,427.0,Mathematics,Gryffindor
+3219,10,5,8,5,7,3,7.0,5.0,False,Lumos,Unicorn Hair,Muggle-born,123.0,Science,Gryffindor
+4186,7,2,7,9,7,4,7.0,7.0,True,Expelliarmus,Unicorn Hair,Muggle-born,,Science,Hufflepuff
+3766,7,9,5,5,8,9,5.0,6.0,True,expeliarmus,Phoenix Feather,Pure-blood,503.0,Science,Slytherin
+3289,6,3,6,10,7,7,,7.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,288.0,Music,Hufflepuff
+3183,3,9,5,2,7,10,4.0,4.0,True,Expelliarmus,Dragon Heartstring,Pure-blood,1468.0,Science,Slytherin
+3545,6,3,7,8,4,7,7.0,7.0,True,Expelliarmus,Phoenix Feather,Half-blood,639.0,Music,Hufflepuff
+3414,3,8,5,2,7,7,4.0,7.0,True,Stupify,Dragon Heartstring,Half-blood,,Music,Slytherin
+3519,9,5,8,9,7,1,7.0,3.0,True,Protego,Unicorn Hair,Half-blood,326.0,Music,Gryffindor
+3713,7,10,5,6,4,10,7.0,7.0,False,Lumos,Unicorn Hair,Pure-blood,1922.0,Mathematics,Slytherin
+3908,4,6,4,10,8,5,6.0,9.0,False,Protego,Phoenix Feather,Half-blood,967.0,Music,Hufflepuff
+3679,4,7,10,7,9,9,9.0,4.0,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,,Science,Ravenclaw
+3385,5,9,7,3,5,7,7.0,4.0,True,Stupefy,Phoenix Feather,Pure-blood,1983.0,Mathematics,Slytherin
+3433,10,5,5,6,9,2,5.0,2.0,True,Stupefy,Dragon Heartstring,Half-blood,234.0,Mathematics,Gryffindor
+3248,6,8,8,3,6,9,7.0,4.0,True,Protego,Dragon Heartstring,Pure-blood,1810.0,Science,Slytherin
+3637,3,4,8,7,5,9,,6.0,False,Lumos,Unicorn Hair,Half-blood,688.0,Music,Ravenclaw
+3473,5,4,6,8,5,5,5.0,8.0,True,Wingardium Leviosa,Phoenix Feather,Muggle-born,208.0,Mathematics,Hufflepuff
+4196,3,10,8,2,8,8,8.0,5.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,1081.0,Mathematics,Slytherin
+3172,6,3,6,10,8,6,9.0,9.0,False,Expelliarmus,Dragon Heartstring,Half-blood,533.0,History,Hufflepuff
+3910,7,10,8,3,7,7,5.0,4.0,True,protego,Phoenix Feather,Pure-blood,1232.0,Music,Slytherin
+3304,5,5,6,9,7,5,7.0,10.0,True,Expelliarmus,Phoenix Feather,Half-blood,,Geography,Hufflepuff
+3643,3,5,10,4,5,5,9.0,6.0,False,Expelliarmus,Phoenix Feather,Muggle-born,101.0,Geography,Ravenclaw
+4057,3,9,9,5,6,9,4.0,4.0,False,Protego,Phoenix Feather,Pure-blood,907.0,History,Slytherin
+4133,4,10,8,3,4,9,7.0,,False,Lumos,Phoenix Feather,Pure-blood,964.0,Art,Slytherin
+3107,10,2,8,9,8,4,7.0,3.0,True,Stupefy,Phoenix Feather,Pure-blood,200.0,History,Gryffindor
+3259,5,2,5,9,4,5,8.0,10.0,False,Expelliarmus,Unicorn Hair,Muggle-born,747.0,Mathematics,Hufflepuff
+3021,7,2,4,5,8,3,6.0,3.0,True,Protego,Unicorn Hair,Half-blood,286.0,History,Gryffindor
+3619,10,4,7,5,7,4,7.0,4.0,True,Stupefy,Phoenix Feather,Half-blood,351.0,Art,Gryffindor
+3843,8,3,4,10,5,5,6.0,9.0,False,Lumos,Unicorn Hair,Muggle-born,335.0,History,Hufflepuff
+3999,5,8,5,6,6,9,8.0,3.0,False,Lumos,Unicorn Hair,Pure-blood,1194.0,Science,Slytherin
+3268,6,4,4,8,7,7,7.0,8.0,False,Expelliarmus,Unicorn Hair,Muggle-born,703.0,History,Hufflepuff
+3546,9,1,6,8,7,3,6.0,2.0,True,Stupefy,Phoenix Feather,Pure-blood,415.0,Science,Gryffindor
+3794,5,8,8,4,7,6,9.0,4.0,False,Protego,Unicorn Hair,Muggle-born,793.0,Geography,Ravenclaw
+3048,5,10,9,6,6,10,,,True,Stupefy,Phoenix Feather,Pure-blood,1324.0,Music,Slytherin
+3212,6,8,6,2,7,7,,7.0,False,Lumos,Phoenix Feather,Pure-blood,1963.0,Art,Slytherin
+4028,9,6,6,9,9,5,7.0,,True,Protego,Unicorn Hair,Muggle-born,248.0,Science,Gryffindor
+3260,4,2,3,9,8,4,9.0,9.0,False,Expelliarmus,Dragon Heartstring,Half-blood,885.0,Art,Hufflepuff
+3211,7,5,10,5,6,6,8.0,,False,protego,Phoenix Feather,Pure-blood,753.0,Science,Ravenclaw
+3100,4,9,6,4,4,9,4.0,3.0,True,Stupefy,Dragon Heartstring,Pure-blood,1381.0,Art,Slytherin
+3888,6,3,6,8,5,6,6.0,10.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,960.0,History,Hufflepuff
+3958,3,5,9,7,8,5,8.0,,False,Stupefy,Phoenix Feather,Pure-blood,545.0,History,Ravenclaw
+3192,9,1,8,7,9,2,5.0,5.0,True,Lumos,Dragon Heartstring,Half-blood,,Music,Gryffindor
+3108,6,10,8,2,7,8,6.0,6.0,False,expeliarmus,Phoenix Feather,Pure-blood,1893.0,Mathematics,Slytherin
+3823,6,5,4,8,7,4,7.0,,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,828.0,History,Hufflepuff
+3693,6,5,8,8,6,7,8.0,8.0,False,protego,Dragon Heartstring,Muggle-born,198.0,Geography,Ravenclaw
+3378,5,10,7,5,4,9,8.0,4.0,True,Lumos,Unicorn Hair,Pure-blood,,Science,Slytherin
+3565,6,4,6,8,7,7,5.0,8.0,True,Wingardium Leviosa,Phoenix Feather,Muggle-born,654.0,Mathematics,Hufflepuff
+3992,10,3,5,8,9,3,8.0,3.0,True,Lumos,Dragon Heartstring,Muggle-born,,Art,Gryffindor
+3778,7,6,7,10,8,4,9.0,9.0,False,Protego,Unicorn Hair,Pure-blood,,Science,Hufflepuff
+3987,5,2,4,8,4,8,5.0,8.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,593.0,History,Hufflepuff
+3641,7,2,4,9,6,4,5.0,,False,Lumos,Phoenix Feather,Half-blood,983.0,Mathematics,Hufflepuff
+3870,3,10,8,2,8,10,5.0,4.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,541.0,Art,Slytherin
+3941,4,4,7,8,7,5,8.0,9.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,948.0,Music,Hufflepuff
+3738,8,1,4,6,7,4,8.0,6.0,True,Stupify,Dragon Heartstring,Pure-blood,467.0,Mathematics,Gryffindor
+3599,5,10,5,6,6,7,6.0,,False,expeliarmus,Unicorn Hair,Pure-blood,1074.0,Science,Slytherin
+3776,5,9,9,3,5,7,6.0,,True,Lumos,Phoenix Feather,Pure-blood,1918.0,Music,Slytherin
+3615,7,3,7,9,7,6,8.0,,True,Wingardium Leviosa,Phoenix Feather,Muggle-born,738.0,Mathematics,Hufflepuff
+3961,3,8,9,4,4,10,7.0,3.0,True,Stupefy,Phoenix Feather,Half-blood,,Art,Slytherin
+3034,5,8,7,6,8,9,8.0,3.0,False,Protego,Phoenix Feather,Pure-blood,1018.0,Science,Slytherin
+3214,10,5,4,7,10,1,5.0,6.0,False,Protego,Dragon Heartstring,Pure-blood,219.0,History,Gryffindor
+3555,5,6,5,10,5,4,5.0,,False,Expelliarmus,Dragon Heartstring,Half-blood,871.0,Music,Hufflepuff
+3572,5,8,8,5,9,7,9.0,7.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,244.0,Geography,Ravenclaw
+3408,4,9,9,3,8,10,5.0,3.0,False,Expelliarmus,Phoenix Feather,Half-blood,809.0,Music,Slytherin
+3607,9,2,7,5,8,3,5.0,2.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,391.0,Geography,Gryffindor
+3805,7,8,5,6,5,7,4.0,4.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,686.0,Science,Slytherin
+3577,8,5,8,5,9,5,8.0,6.0,True,Wingardium Leviosa,Unicorn Hair,Muggle-born,374.0,Geography,Gryffindor
+3811,9,5,7,9,7,1,6.0,2.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,133.0,Mathematics,Gryffindor
+4015,4,5,9,4,9,7,8.0,7.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,,Music,Ravenclaw
+3460,5,9,5,2,4,7,7.0,,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,1934.0,Art,Slytherin
+3569,4,4,3,8,6,4,,10.0,False,Protego,Dragon Heartstring,Muggle-born,,Geography,Hufflepuff
+3720,6,6,6,9,7,8,7.0,8.0,True,Lumos,Dragon Heartstring,Pure-blood,562.0,History,Hufflepuff
+3047,7,5,9,7,8,6,10.0,4.0,False,Stupefy,Unicorn Hair,Half-blood,458.0,Mathematics,Ravenclaw
+4063,7,8,5,4,5,9,6.0,5.0,False,Protego,Phoenix Feather,Half-blood,1793.0,Music,Slytherin
+4064,3,7,9,8,7,6,9.0,7.0,True,Expelliarmus,Phoenix Feather,Muggle-born,275.0,Music,Ravenclaw
+4113,4,4,3,8,4,4,6.0,10.0,True,Protego,Dragon Heartstring,Half-blood,406.0,Science,Hufflepuff
+3581,7,4,5,10,4,Unknown,6.0,7.0,False,Stupefy,Phoenix Feather,Muggle-born,358.0,Music,Hufflepuff
+3978,4,6,8,4,8,5,9.0,5.0,False,Protego,Unicorn Hair,Muggle-born,587.0,Mathematics,Ravenclaw
+3897,5,3,7,9,5,5,6.0,9.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,905.0,Science,Hufflepuff
+3689,10,4,4,5,10,Unknown,7.0,2.0,True,Lumos,Unicorn Hair,Muggle-born,268.0,History,Gryffindor
+3239,3,10,7,4,6,7,8.0,7.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,586.0,Science,Slytherin
+3682,9,2,8,5,7,3,7.0,5.0,True,Lumos,Unicorn Hair,Pure-blood,69.0,Mathematics,Gryffindor
+3559,4,8,9,7,5,5,10.0,4.0,True,Lumos,Dragon Heartstring,Muggle-born,124.0,Art,Ravenclaw
+4120,6,8,9,4,5,9,9.0,6.0,False,Lumos,Unicorn Hair,Half-blood,147.0,Mathematics,Ravenclaw
+3785,6,10,8,2,5,9,4.0,,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,1526.0,Music,Slytherin
+4142,5,9,8,6,8,8,6.0,7.0,True,Wingardium Leviosa,Unicorn Hair,Pure-blood,1234.0,Geography,Slytherin
+3701,7,6,8,6,9,6,9.0,8.0,False,Protego,Unicorn Hair,Half-blood,469.0,Science,Ravenclaw
+3868,7,8,8,4,5,7,4.0,,True,Expelliarmus,Dragon Heartstring,Half-blood,1271.0,Geography,Slytherin
+3539,3,10,6,4,4,9,6.0,3.0,False,Stupefy,Dragon Heartstring,Pure-blood,986.0,Mathematics,Slytherin
+3518,7,4,8,5,5,5,8.0,7.0,False,Stupefy,Dragon Heartstring,Half-blood,,Mathematics,Ravenclaw
+4088,3,5,10,7,6,9,10.0,6.0,False,Protego,Unicorn Hair,Pure-blood,472.0,Mathematics,Ravenclaw
+3852,3,8,7,2,8,7,8.0,3.0,True,Expelliarmus,Dragon Heartstring,Pure-blood,1658.0,Music,Slytherin
+3529,7,4,4,9,8,6,9.0,7.0,True,Expelliarmus,Dragon Heartstring,Muggle-born,275.0,Geography,Hufflepuff
+4069,4,3,3,8,4,7,7.0,7.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,890.0,History,Hufflepuff
+3137,4,9,5,4,8,Unknown,4.0,3.0,True,Stupefy,Unicorn Hair,Half-blood,1948.0,Science,Slytherin
+3327,5,5,6,8,6,6,8.0,7.0,False,Stupefy,Unicorn Hair,Half-blood,500.0,History,Hufflepuff
+3626,7,2,3,10,5,8,9.0,10.0,True,Wingardium Leviosa,Unicorn Hair,Muggle-born,778.0,Geography,Hufflepuff
+3318,6,4,8,5,7,9,8.0,5.0,True,Lumos,Dragon Heartstring,Pure-blood,273.0,Music,Ravenclaw
+3377,7,3,6,8,6,7,7.0,10.0,False,Protego,Phoenix Feather,Half-blood,867.0,Geography,Hufflepuff
+3134,7,7,10,4,5,8,,8.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,,Science,Ravenclaw
+3503,4,8,5,6,4,10,4.0,6.0,False,Lumos,Dragon Heartstring,Pure-blood,1716.0,Science,Slytherin
+3180,4,8,10,5,6,8,9.0,8.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,602.0,Geography,Ravenclaw
+3205,7,8,8,6,7,7,4.0,7.0,False,Protego,Phoenix Feather,Pure-blood,1169.0,Mathematics,Slytherin
+3078,8,3,5,8,7,4,5.0,10.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,350.0,Art,Hufflepuff
+3782,6,5,5,8,5,7,5.0,9.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,718.0,Music,Hufflepuff
+3154,9,4,6,9,7,3,8.0,,False,Lumos,Unicorn Hair,Half-blood,235.0,Geography,Gryffindor
+3033,7,3,4,10,8,8,6.0,9.0,False,Expelliarmus,Phoenix Feather,Half-blood,689.0,History,Hufflepuff
+3321,6,9,8,3,6,8,,6.0,True,Lumos,Dragon Heartstring,Pure-blood,1342.0,Music,Slytherin
+3020,7,10,9,4,8,10,4.0,6.0,True,Lumos,Dragon Heartstring,Pure-blood,,Art,Slytherin
+3847,4,7,8,4,6,7,9.0,8.0,False,Lumos,Dragon Heartstring,Half-blood,513.0,Mathematics,Ravenclaw
+3707,7,4,6,8,7,5,5.0,10.0,True,Expelliarmus,Dragon Heartstring,Muggle-born,358.0,Mathematics,Hufflepuff
+3632,8,4,6,9,8,1,7.0,4.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,422.0,History,Gryffindor
+3458,4,10,6,5,8,9,4.0,6.0,True,Expelliarmus,Phoenix Feather,Half-blood,976.0,Art,Slytherin
+3548,5,6,3,10,5,8,,9.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,450.0,Art,Hufflepuff
+3612,7,5,5,6,7,3,8.0,3.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,187.0,Art,Gryffindor
+3112,8,5,5,8,6,6,9.0,9.0,False,Protego,Dragon Heartstring,Pure-blood,467.0,Art,Hufflepuff
+3415,4,9,6,6,4,8,5.0,3.0,False,Lumos,Unicorn Hair,Muggle-born,1210.0,Music,Slytherin
+4037,5,5,9,8,9,5,10.0,6.0,True,Stupefy,Phoenix Feather,Half-blood,142.0,Music,Ravenclaw
+3757,7,1,4,6,8,2,7.0,2.0,True,Expelliarmus,Unicorn Hair,Pure-blood,382.0,Science,Gryffindor
+3866,8,5,5,10,4,7,6.0,8.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,745.0,Geography,Hufflepuff
+3809,7,3,4,5,9,3,6.0,5.0,False,Expelliarmus,Phoenix Feather,Half-blood,410.0,Mathematics,Gryffindor
+3109,6,2,5,10,8,8,,9.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,355.0,Art,Hufflepuff
+3515,6,6,9,4,7,8,8.0,6.0,False,Expelliarmus,Phoenix Feather,Half-blood,758.0,Geography,Ravenclaw
+3636,3,8,6,6,4,10,4.0,,True,Stupefy,Unicorn Hair,Pure-blood,530.0,History,Slytherin
+3296,7,4,4,8,9,2,6.0,3.0,False,Stupefy,Dragon Heartstring,Pure-blood,296.0,Music,Gryffindor
+3649,7,6,5,9,8,4,8.0,4.0,False,Stupefy,Dragon Heartstring,Half-blood,96.0,Mathematics,Gryffindor
+3929,8,5,7,10,8,6,5.0,8.0,False,Protego,Phoenix Feather,Pure-blood,463.0,Mathematics,Hufflepuff
+4106,7,3,4,8,7,4,5.0,7.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,797.0,Geography,Hufflepuff
+3393,7,2,7,7,7,5,6.0,2.0,False,Protego,Dragon Heartstring,Half-blood,102.0,Music,Gryffindor
+4198,10,1,5,5,10,1,6.0,5.0,True,Protego,Unicorn Hair,Half-blood,229.0,Mathematics,Gryffindor
+3828,4,6,5,9,7,6,9.0,9.0,True,Stupefy,Dragon Heartstring,Half-blood,666.0,History,Hufflepuff
+3431,9,6,4,5,10,4,,4.0,True,Lumos,Phoenix Feather,Pure-blood,354.0,Mathematics,Gryffindor
+3806,7,10,9,6,4,9,6.0,,True,Stupefy,Phoenix Feather,Pure-blood,1256.0,History,Slytherin
+3224,5,9,7,2,8,7,5.0,7.0,False,Stupefy,Dragon Heartstring,Muggle-born,1255.0,Geography,Slytherin
+4195,7,5,5,10,8,7,8.0,8.0,False,Protego,Dragon Heartstring,Half-blood,985.0,Art,Hufflepuff
+3527,9,2,5,5,8,4,7.0,4.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,263.0,Art,Gryffindor
+3381,8,2,3,9,5,7,9.0,10.0,False,Lumos,Phoenix Feather,Half-blood,764.0,Mathematics,Hufflepuff
+3036,7,5,8,8,9,8,10.0,8.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,,Mathematics,Ravenclaw
+4160,3,8,9,7,5,6,,4.0,False,Lumos,Phoenix Feather,Muggle-born,131.0,Art,Ravenclaw
+3104,4,9,6,5,8,7,5.0,3.0,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,603.0,Science,Slytherin
+4147,6,4,10,7,5,9,,6.0,False,Stupefy,Phoenix Feather,Muggle-born,145.0,Music,Ravenclaw
+3216,9,4,5,6,10,3,5.0,3.0,True,Expelliarmus,Dragon Heartstring,Half-blood,61.0,Art,Gryffindor
+3395,4,8,8,6,4,7,7.0,6.0,False,Lumos,Phoenix Feather,Half-blood,815.0,Geography,Slytherin
+3804,4,10,9,4,6,9,4.0,6.0,False,Protego,Dragon Heartstring,Pure-blood,929.0,Art,Slytherin
+4050,5,4,6,10,7,5,8.0,7.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,725.0,Art,Hufflepuff
+3980,10,4,6,6,8,2,8.0,6.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,323.0,Art,Gryffindor
+4096,6,8,9,7,7,6,10.0,4.0,False,Lumos,Unicorn Hair,Pure-blood,300.0,Art,Ravenclaw
+3589,7,5,5,5,7,1,6.0,2.0,False,Lumos,Dragon Heartstring,Muggle-born,495.0,Art,Gryffindor
+3623,10,4,4,6,9,4,5.0,5.0,True,Stupify,Dragon Heartstring,Half-blood,227.0,Science,Gryffindor
+3350,7,2,6,9,9,3,5.0,3.0,True,Expelliarmus,Unicorn Hair,Pure-blood,304.0,Geography,Gryffindor
+3001,7,9,9,3,8,7,8.0,4.0,False,Lumos,Dragon Heartstring,Pure-blood,1011.0,Mathematics,Slytherin
+3608,5,5,7,8,7,6,6.0,7.0,False,Expelliarmus,Unicorn Hair,Muggle-born,674.0,Geography,Hufflepuff
+4146,6,7,9,7,5,7,10.0,6.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,630.0,Science,Ravenclaw
+3193,8,5,5,5,10,5,5.0,4.0,False,Stupify,Dragon Heartstring,Muggle-born,459.0,Music,Gryffindor
+3576,10,1,4,8,7,1,7.0,2.0,True,Lumos,Unicorn Hair,Half-blood,,Geography,Gryffindor
+3797,8,5,7,10,5,5,9.0,9.0,False,Stupefy,Phoenix Feather,Muggle-born,557.0,Mathematics,Hufflepuff
+3076,8,6,4,9,4,5,5.0,8.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,,Art,Hufflepuff
+3916,4,6,10,7,5,5,10.0,6.0,False,Stupefy,Unicorn Hair,Pure-blood,566.0,Geography,Ravenclaw
+3947,8,3,4,9,9,5,6.0,5.0,False,Expelliarmus,Unicorn Hair,Muggle-born,225.0,History,Gryffindor
+3990,7,5,8,8,5,5,10.0,7.0,True,Wingardium Leviosa,Phoenix Feather,Muggle-born,120.0,Music,Ravenclaw
+4065,6,10,6,2,5,9,,,False,Protego,Unicorn Hair,Pure-blood,1646.0,History,Slytherin
+3803,7,8,8,8,5,7,8.0,4.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,206.0,Science,Ravenclaw
+4027,8,4,6,6,8,4,,2.0,True,Lumos,Unicorn Hair,Half-blood,88.0,Science,Gryffindor
+3262,5,9,5,5,5,9,4.0,7.0,True,Protego,Unicorn Hair,Pure-blood,1611.0,Mathematics,Slytherin
+3731,7,1,6,7,9,1,7.0,5.0,True,Protego,Unicorn Hair,Half-blood,119.0,Art,Gryffindor
+3681,7,1,4,6,8,5,6.0,2.0,True,Protego,Phoenix Feather,Muggle-born,111.0,History,Gryffindor
+3504,4,6,5,10,4,5,8.0,8.0,True,Expelliarmus,Phoenix Feather,Muggle-born,756.0,Science,Hufflepuff
+3122,9,3,5,9,10,4,5.0,5.0,True,Stupefy,Dragon Heartstring,Half-blood,244.0,Mathematics,Gryffindor
+3125,7,2,3,9,4,6,9.0,9.0,True,Stupefy,Unicorn Hair,Pure-blood,894.0,Science,Hufflepuff
+4074,5,6,4,10,6,6,6.0,,False,Expelliarmus,Dragon Heartstring,Half-blood,833.0,Geography,Hufflepuff
+3130,9,5,4,6,7,3,5.0,,False,Expelliarmus,Unicorn Hair,Muggle-born,79.0,Art,Gryffindor
+3966,3,9,7,2,5,10,5.0,5.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,829.0,Art,Slytherin
+3349,3,8,9,2,5,8,6.0,4.0,True,Protego,Phoenix Feather,Pure-blood,1988.0,History,Slytherin
+3883,5,4,3,10,8,7,8.0,9.0,True,Protego,Phoenix Feather,Half-blood,,History,Hufflepuff
+3402,8,2,7,8,6,5,6.0,9.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,272.0,Music,Hufflepuff
+3970,7,9,5,2,5,8,5.0,5.0,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,1570.0,Geography,Slytherin
+3339,6,8,6,4,5,8,8.0,6.0,True,Protego,Dragon Heartstring,Half-blood,914.0,Music,Slytherin
+3683,5,8,8,8,9,9,9.0,5.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,,Geography,Ravenclaw
+3389,5,2,5,10,8,5,9.0,,False,Expelliarmus,Phoenix Feather,Muggle-born,712.0,Mathematics,Hufflepuff
+3762,9,1,6,8,7,5,8.0,3.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,345.0,Music,Gryffindor
+3634,3,5,8,8,8,6,8.0,8.0,True,Lumos,Phoenix Feather,Pure-blood,518.0,Mathematics,Ravenclaw
+3226,8,5,4,7,8,5,8.0,6.0,True,Expelliarmus,Dragon Heartstring,Pure-blood,306.0,Mathematics,Gryffindor
+3277,8,1,6,7,7,1,6.0,4.0,True,Protego,Dragon Heartstring,Pure-blood,495.0,Art,Gryffindor
+4174,4,8,7,2,5,10,8.0,3.0,True,Expelliarmus,Dragon Heartstring,Pure-blood,1177.0,Mathematics,Slytherin
+3046,10,2,4,5,9,1,6.0,3.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,57.0,Mathematics,Gryffindor
+3257,4,10,9,4,5,8,5.0,5.0,True,Expelliarmus,Phoenix Feather,Half-blood,1450.0,Mathematics,Slytherin
+3993,7,5,6,8,7,4,8.0,9.0,True,Lumos,Phoenix Feather,Half-blood,342.0,Geography,Hufflepuff
+4097,4,5,10,5,5,6,10.0,8.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,,Art,Ravenclaw
+3113,9,3,7,8,8,3,6.0,5.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,294.0,Mathematics,Gryffindor
+3421,6,10,6,2,6,9,5.0,5.0,False,Expelliarmus,Phoenix Feather,Muggle-born,674.0,Art,Slytherin
+3492,5,8,8,3,5,10,7.0,7.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,850.0,Art,Slytherin
+3052,5,3,4,9,5,6,5.0,9.0,False,protego,Dragon Heartstring,Half-blood,488.0,Science,Hufflepuff
+3871,7,8,8,6,8,10,5.0,,True,Stupefy,Dragon Heartstring,Pure-blood,1999.0,Mathematics,Slytherin
+3153,5,9,5,6,6,7,8.0,7.0,True,Expelliarmus,Phoenix Feather,Half-blood,,Art,Slytherin
+3756,8,3,4,8,9,2,7.0,3.0,False,Expelliarmus,Unicorn Hair,Muggle-born,200.0,Mathematics,Gryffindor
+4166,6,5,9,7,7,8,10.0,7.0,False,Expelliarmus,Phoenix Feather,Pure-blood,389.0,Geography,Ravenclaw
+3748,5,2,3,10,4,6,6.0,10.0,False,Protego,Dragon Heartstring,Half-blood,926.0,Mathematics,Hufflepuff
+3817,7,9,8,2,4,8,8.0,4.0,False,Lumos,Unicorn Hair,Half-blood,842.0,Art,Slytherin
+3054,3,9,5,4,5,9,5.0,7.0,True,Stupefy,Unicorn Hair,Pure-blood,1438.0,Science,Slytherin
+3493,6,9,6,3,5,9,5.0,,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,816.0,History,Slytherin
+3462,8,5,6,8,5,7,7.0,9.0,False,Lumos,Dragon Heartstring,Muggle-born,897.0,Mathematics,Hufflepuff
+3965,7,5,4,10,8,6,5.0,7.0,False,Protego,Unicorn Hair,Pure-blood,288.0,Mathematics,Hufflepuff
+3808,7,2,8,6,8,5,6.0,3.0,True,Expelliarmus,Unicorn Hair,Half-blood,208.0,Mathematics,Gryffindor
+3917,3,8,8,6,5,9,,5.0,False,Lumos,Unicorn Hair,Pure-blood,1850.0,Music,Slytherin
+3854,8,5,8,8,8,5,8.0,3.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,94.0,Geography,Gryffindor
+3889,7,7,10,7,8,5,,8.0,False,Stupefy,Dragon Heartstring,Muggle-born,675.0,Science,Ravenclaw
+3593,8,1,4,6,9,3,7.0,,False,Expelliarmus,Dragon Heartstring,Half-blood,454.0,Science,Gryffindor
+3142,5,6,6,8,5,6,7.0,9.0,False,Protego,Unicorn Hair,Half-blood,982.0,Mathematics,Hufflepuff
+3575,6,6,9,5,9,9,10.0,7.0,False,Protego,Phoenix Feather,Half-blood,714.0,Music,Ravenclaw
+3954,5,6,5,9,5,8,6.0,8.0,False,protego,Phoenix Feather,Muggle-born,900.0,History,Hufflepuff
+3446,5,9,7,3,7,7,4.0,6.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,820.0,Art,Slytherin
+3642,7,10,6,6,8,7,,6.0,False,Protego,Phoenix Feather,Pure-blood,839.0,History,Slytherin
+4045,10,5,5,8,9,3,8.0,4.0,True,Lumos,Unicorn Hair,Muggle-born,104.0,Science,Gryffindor
+3390,7,10,9,6,4,10,6.0,7.0,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,797.0,Mathematics,Slytherin
+3120,5,8,9,4,5,9,6.0,4.0,False,Stupefy,Phoenix Feather,Pure-blood,1764.0,Music,Slytherin
+3400,8,5,4,8,10,1,5.0,3.0,False,Protego,Unicorn Hair,Pure-blood,,Science,Gryffindor
+3060,10,3,6,5,10,1,6.0,3.0,True,Expelliarmus,Unicorn Hair,Pure-blood,236.0,Geography,Gryffindor
+3544,8,5,4,6,8,3,6.0,6.0,False,Stupefy,Phoenix Feather,Muggle-born,258.0,History,Gryffindor
+4159,7,4,9,4,5,6,9.0,5.0,False,Protego,Unicorn Hair,Pure-blood,745.0,Mathematics,Ravenclaw
+3359,6,9,9,2,6,8,5.0,5.0,False,Lumos,Phoenix Feather,Pure-blood,1999.0,Music,Slytherin
+3394,5,3,4,8,4,5,7.0,9.0,False,Expelliarmus,Phoenix Feather,Half-blood,718.0,Mathematics,Hufflepuff
+3710,4,8,9,6,5,10,5.0,7.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,664.0,Mathematics,Slytherin
+3759,8,4,5,10,6,4,7.0,10.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,774.0,History,Hufflepuff
+3614,3,7,10,5,9,8,,5.0,False,Lumos,Dragon Heartstring,Half-blood,173.0,History,Ravenclaw
+3189,3,10,9,5,4,9,7.0,4.0,True,Lumos,Dragon Heartstring,Pure-blood,969.0,Geography,Slytherin
+4185,7,5,8,9,9,1,8.0,4.0,True,Protego,Dragon Heartstring,Pure-blood,372.0,Geography,Gryffindor
+3398,4,5,3,10,5,5,8.0,10.0,False,Protego,Phoenix Feather,Pure-blood,745.0,Music,Hufflepuff
+3879,7,3,8,9,7,4,7.0,2.0,False,Protego,Phoenix Feather,Half-blood,211.0,Mathematics,Gryffindor
+3386,4,6,7,8,8,8,5.0,7.0,False,Expelliarmus,Phoenix Feather,Pure-blood,614.0,Geography,Hufflepuff
+3022,6,2,3,10,8,5,7.0,10.0,False,Expelliarmus,Phoenix Feather,Half-blood,975.0,Mathematics,Hufflepuff
+3019,8,6,4,6,8,5,8.0,3.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,379.0,Mathematics,Gryffindor
+4084,6,3,3,9,4,8,,10.0,False,Protego,Unicorn Hair,Pure-blood,530.0,Music,Hufflepuff
+3471,7,8,5,5,7,9,4.0,7.0,True,Expelliarmus,Dragon Heartstring,Pure-blood,1221.0,Geography,Slytherin
+3616,7,4,5,9,4,6,9.0,7.0,False,protego,Dragon Heartstring,Muggle-born,362.0,Geography,Hufflepuff
+3500,10,3,7,6,7,5,7.0,4.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,62.0,Art,Gryffindor
+3882,9,1,4,9,10,1,5.0,2.0,True,Stupify,Phoenix Feather,Half-blood,121.0,Mathematics,Gryffindor
+3265,4,4,7,10,7,7,5.0,8.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,599.0,History,Hufflepuff
+3353,3,10,6,5,4,8,8.0,5.0,True,Protego,Phoenix Feather,Half-blood,1594.0,Geography,Slytherin
+4066,8,2,6,7,7,3,7.0,3.0,True,expeliarmus,Unicorn Hair,Half-blood,451.0,Music,Gryffindor
+3138,7,2,3,8,8,7,5.0,7.0,False,Lumos,Phoenix Feather,Half-blood,724.0,Art,Hufflepuff
+3079,7,4,4,7,10,4,6.0,,True,Stupify,Dragon Heartstring,Half-blood,146.0,Art,Gryffindor
+3890,8,2,5,5,8,4,7.0,3.0,True,Lumos,Unicorn Hair,Half-blood,103.0,History,Gryffindor
+3812,7,3,7,8,6,8,7.0,8.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,326.0,Mathematics,Hufflepuff
+3858,9,6,7,5,10,4,8.0,5.0,False,Protego,Phoenix Feather,Half-blood,497.0,Art,Gryffindor
+3466,4,8,9,4,5,5,9.0,7.0,False,Expelliarmus,Dragon Heartstring,Muggle-born,,History,Ravenclaw
+3726,7,4,5,8,5,6,5.0,,True,Expelliarmus,Phoenix Feather,Half-blood,790.0,Geography,Hufflepuff
+3144,8,2,8,8,9,4,6.0,4.0,True,Wingardium Leviosa,Dragon Heartstring,Muggle-born,216.0,Art,Gryffindor
+3081,5,2,5,8,7,6,,7.0,False,Lumos,Phoenix Feather,Pure-blood,281.0,Geography,Hufflepuff
+4073,7,6,3,8,8,5,6.0,,False,expeliarmus,Unicorn Hair,Half-blood,652.0,Geography,Hufflepuff
+3365,10,2,6,5,9,5,6.0,3.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,396.0,History,Gryffindor
+3591,7,9,5,5,5,7,8.0,7.0,False,Protego,Dragon Heartstring,Pure-blood,1825.0,Mathematics,Slytherin
+3250,6,10,6,6,4,8,7.0,7.0,True,Stupefy,Phoenix Feather,Pure-blood,1220.0,History,Slytherin
+3717,5,4,5,9,8,8,9.0,7.0,False,Lumos,Unicorn Hair,Half-blood,395.0,Geography,Hufflepuff
+3667,7,10,7,3,8,9,7.0,5.0,True,expeliarmus,Phoenix Feather,Half-blood,911.0,Science,Slytherin
+4052,5,6,10,7,7,8,10.0,8.0,True,Expelliarmus,Dragon Heartstring,Muggle-born,,Art,Ravenclaw
+3111,10,2,6,8,7,4,5.0,4.0,True,Protego,Phoenix Feather,Half-blood,,History,Gryffindor
+3169,7,4,8,8,8,7,8.0,,False,Stupify,Dragon Heartstring,Pure-blood,690.0,Science,Ravenclaw
+4092,7,4,6,9,8,4,7.0,7.0,True,Stupefy,Unicorn Hair,Half-blood,715.0,Science,Hufflepuff
+3039,6,4,3,9,4,6,9.0,10.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,880.0,Music,Hufflepuff
+3915,8,3,3,9,5,4,5.0,10.0,False,Lumos,Phoenix Feather,Muggle-born,730.0,Geography,Hufflepuff
+4107,7,1,6,8,8,3,5.0,,True,Wingardium Leviosa,Unicorn Hair,Half-blood,420.0,History,Gryffindor
+3143,8,3,6,5,10,4,,6.0,True,Protego,Phoenix Feather,Half-blood,132.0,Art,Gryffindor
+4077,10,3,6,9,9,3,,5.0,False,Expelliarmus,Phoenix Feather,Muggle-born,460.0,History,Gryffindor
+3030,4,4,4,8,5,5,9.0,7.0,False,Protego,Phoenix Feather,Muggle-born,329.0,History,Hufflepuff
+3802,5,7,9,4,6,6,8.0,,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,436.0,History,Ravenclaw
+3874,5,6,4,8,4,8,5.0,8.0,False,Protego,Dragon Heartstring,Muggle-born,421.0,Geography,Hufflepuff
+3955,5,4,8,6,7,5,10.0,,False,Lumos,Dragon Heartstring,Half-blood,139.0,Art,Ravenclaw
+3271,3,8,9,8,8,8,8.0,4.0,False,Lumos,Dragon Heartstring,Pure-blood,,Geography,Ravenclaw
+3438,5,9,5,6,4,9,6.0,4.0,True,Stupefy,Unicorn Hair,Pure-blood,822.0,Mathematics,Slytherin
+3404,7,10,7,5,4,Unknown,7.0,7.0,False,Stupefy,Unicorn Hair,Pure-blood,1247.0,Music,Slytherin
+3783,4,6,4,8,4,8,8.0,8.0,True,Lumos,Phoenix Feather,Half-blood,705.0,Science,Hufflepuff
+3042,7,6,6,8,4,6,5.0,,False,Wingardium Leviosa,Unicorn Hair,Half-blood,860.0,History,Hufflepuff
+3316,9,4,6,9,10,Unknown,7.0,3.0,True,Expelliarmus,Unicorn Hair,Half-blood,131.0,Art,Gryffindor
+3867,4,9,5,5,5,8,8.0,5.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,593.0,Mathematics,Slytherin
+3724,7,9,7,6,7,8,5.0,4.0,False,Lumos,Phoenix Feather,Pure-blood,791.0,Mathematics,Slytherin
+3399,4,4,9,8,5,6,9.0,4.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,393.0,Mathematics,Ravenclaw
+3901,7,6,8,9,8,1,5.0,3.0,True,Lumos,Dragon Heartstring,Muggle-born,494.0,Art,Gryffindor
+3851,4,2,3,9,6,8,9.0,8.0,True,expeliarmus,Phoenix Feather,Muggle-born,765.0,Science,Hufflepuff
+3725,7,8,10,4,7,9,10.0,,True,Protego,Phoenix Feather,Half-blood,,Mathematics,Ravenclaw
+4024,3,6,8,4,6,8,,7.0,False,Lumos,Phoenix Feather,Pure-blood,173.0,Art,Ravenclaw
+3819,4,5,8,5,6,8,9.0,7.0,False,expeliarmus,Dragon Heartstring,Pure-blood,447.0,Mathematics,Ravenclaw
+3483,8,2,4,9,4,7,6.0,10.0,False,Lumos,Unicorn Hair,Muggle-born,659.0,Music,Hufflepuff
+3235,3,4,9,6,9,5,8.0,4.0,False,Expelliarmus,Dragon Heartstring,Half-blood,148.0,Science,Ravenclaw
+4184,8,2,7,9,4,4,5.0,7.0,False,Expelliarmus,Unicorn Hair,Half-blood,971.0,History,Hufflepuff
+3007,8,3,4,8,9,1,,2.0,True,Lumos,Phoenix Feather,Half-blood,382.0,Mathematics,Gryffindor
+4126,5,5,8,4,9,5,8.0,4.0,True,Stupefy,Unicorn Hair,Muggle-born,602.0,Art,Ravenclaw
+3862,7,3,5,8,7,8,6.0,8.0,False,Stupefy,Unicorn Hair,Half-blood,705.0,Music,Hufflepuff
+3831,5,4,5,9,8,7,5.0,10.0,False,Lumos,Phoenix Feather,Half-blood,355.0,Geography,Hufflepuff
+3976,4,8,5,5,4,9,6.0,5.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,,History,Slytherin
+3225,6,8,5,4,6,7,4.0,4.0,False,Lumos,Phoenix Feather,Pure-blood,638.0,Geography,Slytherin
+4168,4,4,10,4,5,5,9.0,5.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,427.0,Music,Ravenclaw
+3601,7,8,8,2,5,7,6.0,3.0,False,Stupefy,Phoenix Feather,Pure-blood,1959.0,Geography,Slytherin
+3829,4,9,6,3,7,Unknown,4.0,5.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,762.0,Music,Slytherin
+4004,5,10,9,2,4,10,5.0,6.0,False,Stupify,Phoenix Feather,Pure-blood,1166.0,Science,Slytherin
+3229,4,2,6,8,8,7,,7.0,False,Lumos,Dragon Heartstring,Half-blood,289.0,Art,Hufflepuff
+3315,7,3,3,10,4,5,,,False,expeliarmus,Unicorn Hair,Muggle-born,264.0,Music,Hufflepuff
+3971,4,5,5,8,5,5,7.0,7.0,False,Protego,Dragon Heartstring,Pure-blood,758.0,History,Hufflepuff
+3450,10,6,7,7,10,Unknown,6.0,5.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,213.0,Geography,Gryffindor
+3869,5,4,5,9,4,6,7.0,9.0,False,Lumos,Unicorn Hair,Half-blood,861.0,Mathematics,Hufflepuff
+3017,10,5,8,6,8,1,6.0,4.0,True,Protego,Unicorn Hair,Pure-blood,255.0,Music,Gryffindor
+3818,4,6,10,7,8,5,,8.0,True,Stupefy,Phoenix Feather,Muggle-born,320.0,Science,Ravenclaw
+3380,6,4,8,4,9,9,10.0,5.0,False,Lumos,Dragon Heartstring,Pure-blood,,Mathematics,Ravenclaw
+3841,6,8,6,6,5,7,4.0,3.0,True,Lumos,Dragon Heartstring,Half-blood,777.0,History,Slytherin
+4150,6,5,9,7,9,7,9.0,5.0,False,Protego,Dragon Heartstring,Muggle-born,639.0,Science,Ravenclaw
+3872,3,6,8,5,7,7,9.0,6.0,True,Expelliarmus,Phoenix Feather,Muggle-born,593.0,Science,Ravenclaw
+4087,3,10,6,6,8,7,5.0,5.0,False,Expelliarmus,Phoenix Feather,Half-blood,1316.0,Mathematics,Slytherin
+4018,7,9,8,2,7,8,,4.0,False,Protego,Unicorn Hair,Pure-blood,1046.0,History,Slytherin
+3287,5,2,7,9,7,4,5.0,7.0,False,protego,Unicorn Hair,Pure-blood,612.0,Art,Hufflepuff
+3721,3,10,9,3,6,10,6.0,6.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,1570.0,Music,Slytherin
+3826,3,4,9,7,9,Unknown,9.0,4.0,False,Stupefy,Dragon Heartstring,Pure-blood,530.0,Science,Ravenclaw
+3603,8,3,4,6,8,1,5.0,4.0,True,Stupefy,Phoenix Feather,Half-blood,151.0,History,Gryffindor
+3594,6,9,5,3,8,8,,7.0,True,Stupefy,Dragon Heartstring,Pure-blood,1244.0,Music,Slytherin
+3139,4,8,7,2,5,8,7.0,3.0,False,Protego,Unicorn Hair,Pure-blood,,History,Slytherin
+3960,8,6,7,10,8,4,6.0,7.0,False,Stupefy,Dragon Heartstring,Half-blood,222.0,Mathematics,Hufflepuff
+3780,6,5,7,9,4,7,5.0,9.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,680.0,Art,Hufflepuff
+3312,4,5,6,8,4,7,8.0,10.0,False,Lumos,Phoenix Feather,Muggle-born,710.0,Art,Hufflepuff
+3742,7,10,5,2,5,8,6.0,7.0,False,Lumos,Dragon Heartstring,Half-blood,667.0,Science,Slytherin
+3962,10,1,6,9,10,1,7.0,3.0,True,Wingardium Leviosa,Unicorn Hair,Muggle-born,,Geography,Gryffindor
+3652,4,5,8,8,7,Unknown,10.0,4.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,355.0,Music,Ravenclaw
+3123,7,3,5,10,6,8,8.0,9.0,False,Stupefy,Unicorn Hair,Muggle-born,430.0,Science,Hufflepuff
+3814,7,2,7,8,7,Unknown,8.0,7.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,495.0,History,Hufflepuff
+3946,8,6,7,6,8,4,6.0,3.0,True,Expelliarmus,Phoenix Feather,Half-blood,95.0,History,Gryffindor
+4012,5,3,7,9,7,5,8.0,7.0,False,Expelliarmus,Unicorn Hair,Pure-blood,548.0,Science,Hufflepuff
+4138,7,4,7,6,8,4,7.0,6.0,False,Lumos,Unicorn Hair,Pure-blood,475.0,History,Gryffindor
+3833,6,3,7,9,7,7,6.0,9.0,False,Protego,Dragon Heartstring,Half-blood,470.0,Mathematics,Hufflepuff
+3455,7,3,5,9,4,8,8.0,9.0,False,Lumos,Phoenix Feather,Pure-blood,646.0,Geography,Hufflepuff
+3956,8,4,5,8,6,6,9.0,9.0,False,Lumos,Phoenix Feather,Pure-blood,582.0,Science,Hufflepuff
+3251,8,1,7,7,8,4,6.0,3.0,False,Expelliarmus,Unicorn Hair,Half-blood,157.0,Science,Gryffindor
+3467,5,6,9,8,9,8,8.0,7.0,False,Stupefy,Dragon Heartstring,Muggle-born,318.0,Geography,Ravenclaw
+4170,7,4,7,8,6,6,9.0,8.0,False,Protego,Phoenix Feather,Half-blood,213.0,Mathematics,Hufflepuff
+3705,9,4,6,8,10,4,8.0,2.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,,Music,Gryffindor
+3292,8,5,4,5,10,Unknown,7.0,3.0,True,Lumos,Dragon Heartstring,Half-blood,185.0,Mathematics,Gryffindor
+3977,3,10,5,5,7,Unknown,6.0,4.0,False,Expelliarmus,Unicorn Hair,Half-blood,695.0,History,Slytherin
+3781,8,2,5,8,6,4,6.0,7.0,True,Protego,Dragon Heartstring,Half-blood,209.0,History,Hufflepuff
+3354,4,9,8,5,7,9,5.0,7.0,True,Protego,Dragon Heartstring,Pure-blood,1753.0,Geography,Slytherin
+3959,3,9,9,5,7,10,6.0,5.0,False,Stupefy,Dragon Heartstring,Pure-blood,1614.0,Music,Slytherin
+4041,3,9,6,6,5,7,7.0,4.0,True,Stupefy,Phoenix Feather,Pure-blood,810.0,Geography,Slytherin
+3209,7,6,8,7,6,9,10.0,8.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,155.0,Science,Ravenclaw
+3435,3,8,8,6,9,5,9.0,6.0,False,Lumos,Phoenix Feather,Half-blood,441.0,Art,Ravenclaw
+3055,3,10,8,5,5,9,8.0,3.0,False,Stupify,Dragon Heartstring,Pure-blood,1469.0,Geography,Slytherin
+3706,3,9,9,6,7,10,4.0,4.0,True,Stupefy,Phoenix Feather,Pure-blood,702.0,Music,Slytherin
+3810,3,8,6,5,6,9,6.0,3.0,False,Expelliarmus,Unicorn Hair,Pure-blood,1262.0,Science,Slytherin
+3355,3,8,8,5,8,9,9.0,,False,Lumos,Unicorn Hair,Pure-blood,,Art,Ravenclaw
+4156,9,5,5,9,10,1,7.0,4.0,False,Expelliarmus,Phoenix Feather,Pure-blood,,Science,Gryffindor
+3497,5,4,6,10,5,6,5.0,9.0,False,Protego,Dragon Heartstring,Half-blood,541.0,Mathematics,Hufflepuff
+3256,8,2,3,9,6,7,9.0,9.0,False,Lumos,Unicorn Hair,Muggle-born,749.0,Science,Hufflepuff
+3703,5,10,8,3,5,10,5.0,5.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,1012.0,Science,Slytherin
+3310,10,2,7,7,7,5,5.0,2.0,False,Lumos,Phoenix Feather,Half-blood,,Geography,Gryffindor
+3758,5,6,4,9,4,6,9.0,10.0,False,Stupefy,Unicorn Hair,Half-blood,645.0,History,Hufflepuff
+4051,3,10,6,2,7,7,4.0,6.0,True,Protego,Dragon Heartstring,Half-blood,1694.0,History,Slytherin
+3552,6,8,8,4,6,9,7.0,5.0,True,Protego,Phoenix Feather,Pure-blood,697.0,Geography,Slytherin
+4089,4,8,9,2,8,9,4.0,7.0,False,Lumos,Phoenix Feather,Pure-blood,1764.0,Geography,Slytherin
+4199,5,5,10,4,6,8,9.0,4.0,False,Protego,Unicorn Hair,Muggle-born,180.0,Art,Ravenclaw
+4177,3,9,6,2,5,7,4.0,6.0,False,Lumos,Unicorn Hair,Half-blood,610.0,History,Slytherin
+3207,7,3,4,10,7,4,7.0,9.0,False,Expelliarmus,Phoenix Feather,Muggle-born,485.0,History,Hufflepuff
+4112,6,4,6,8,5,7,8.0,10.0,True,Lumos,Phoenix Feather,Muggle-born,906.0,Mathematics,Hufflepuff
+3064,6,9,6,3,4,8,7.0,5.0,True,Expelliarmus,Unicorn Hair,Pure-blood,1063.0,Mathematics,Slytherin
+3791,6,8,9,8,9,8,10.0,6.0,False,Lumos,Phoenix Feather,Pure-blood,652.0,Art,Ravenclaw
+3088,8,4,6,7,10,1,5.0,,True,Lumos,Phoenix Feather,Pure-blood,336.0,Science,Gryffindor
+3491,5,8,5,3,7,Unknown,5.0,4.0,False,Stupify,Phoenix Feather,Pure-blood,1375.0,Mathematics,Slytherin
+3222,8,5,8,5,8,Unknown,8.0,3.0,False,Stupefy,Unicorn Hair,Half-blood,251.0,Art,Gryffindor
+3922,6,8,8,4,5,8,10.0,6.0,False,Lumos,Dragon Heartstring,Pure-blood,524.0,Music,Ravenclaw
+3145,9,2,8,6,7,1,8.0,6.0,False,Expelliarmus,Phoenix Feather,Half-blood,340.0,Science,Gryffindor
+3996,6,2,3,8,8,8,7.0,8.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,,Geography,Hufflepuff
+3953,4,5,8,6,6,9,10.0,6.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,775.0,Science,Ravenclaw
+3848,7,10,9,5,6,7,7.0,6.0,True,Stupefy,Unicorn Hair,Half-blood,1343.0,Science,Slytherin
+4136,7,9,7,4,5,10,6.0,7.0,False,Lumos,Phoenix Feather,Half-blood,1500.0,Mathematics,Slytherin
+4135,7,2,3,9,8,5,7.0,7.0,False,Stupefy,Dragon Heartstring,Muggle-born,934.0,Music,Hufflepuff
+3671,8,3,6,5,9,2,5.0,3.0,True,Lumos,Unicorn Hair,Muggle-born,98.0,Art,Gryffindor
+3865,7,6,4,8,10,5,8.0,3.0,False,Stupefy,Dragon Heartstring,Muggle-born,,History,Gryffindor
+3396,7,5,4,9,10,5,7.0,4.0,False,Lumos,Dragon Heartstring,Pure-blood,331.0,Science,Gryffindor
+3668,9,4,6,9,10,4,5.0,2.0,True,Lumos,Phoenix Feather,Half-blood,99.0,Music,Gryffindor
+4183,10,2,8,8,10,2,5.0,3.0,True,Protego,Phoenix Feather,Half-blood,341.0,Science,Gryffindor
+3288,10,6,7,7,7,4,8.0,,True,Protego,Dragon Heartstring,Half-blood,434.0,Geography,Gryffindor
+3087,4,4,4,8,5,4,6.0,,False,protego,Dragon Heartstring,Pure-blood,211.0,History,Hufflepuff
+3187,4,7,8,5,8,5,,4.0,False,Lumos,Phoenix Feather,Pure-blood,514.0,Art,Ravenclaw
+3807,10,6,6,5,7,4,8.0,,True,Lumos,Phoenix Feather,Half-blood,192.0,Geography,Gryffindor
+3507,3,8,9,7,7,9,10.0,8.0,True,Protego,Unicorn Hair,Half-blood,799.0,History,Ravenclaw
+3151,5,4,4,10,4,5,9.0,10.0,True,Wingardium Leviosa,Unicorn Hair,Muggle-born,248.0,Science,Hufflepuff
+3468,5,6,8,8,7,7,10.0,,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,,Science,Ravenclaw
+3774,3,8,7,3,4,10,5.0,3.0,False,Stupefy,Dragon Heartstring,Pure-blood,1896.0,Art,Slytherin
+3163,6,8,9,8,6,9,9.0,7.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,,Music,Ravenclaw
+4033,4,6,8,5,7,9,8.0,4.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,146.0,Music,Ravenclaw
+3771,9,5,8,5,10,2,7.0,4.0,True,Expelliarmus,Phoenix Feather,Half-blood,403.0,Science,Gryffindor
+3968,4,4,10,6,6,5,,4.0,True,Stupefy,Phoenix Feather,Half-blood,271.0,Mathematics,Ravenclaw
+4029,4,6,7,8,6,7,9.0,8.0,False,Protego,Phoenix Feather,Half-blood,353.0,History,Hufflepuff
+3261,5,4,5,9,8,8,8.0,8.0,False,Stupify,Phoenix Feather,Muggle-born,731.0,Music,Hufflepuff
+4094,4,8,10,8,9,6,8.0,6.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,360.0,History,Ravenclaw
+3777,7,5,7,10,4,6,7.0,7.0,False,Lumos,Phoenix Feather,Muggle-born,,Music,Hufflepuff
+4000,4,8,9,6,8,8,9.0,8.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,257.0,Mathematics,Ravenclaw
+4062,7,3,3,9,4,5,5.0,10.0,True,Protego,Unicorn Hair,Pure-blood,785.0,Music,Hufflepuff
+3043,9,4,6,6,7,2,6.0,2.0,True,Lumos,Unicorn Hair,Pure-blood,411.0,Music,Gryffindor
+3150,6,5,5,9,8,4,9.0,9.0,True,Lumos,Phoenix Feather,Muggle-born,919.0,Art,Hufflepuff
+3198,7,3,5,10,7,4,7.0,8.0,False,Stupefy,Unicorn Hair,Half-blood,733.0,Art,Hufflepuff
+4081,6,9,7,5,7,8,4.0,3.0,False,Lumos,Dragon Heartstring,Pure-blood,1942.0,Art,Slytherin
+3423,6,9,7,3,8,Unknown,7.0,,True,Protego,Phoenix Feather,Pure-blood,507.0,Art,Slytherin
+3379,4,5,5,10,4,6,7.0,8.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,318.0,Science,Hufflepuff
+3914,5,7,9,4,7,8,8.0,7.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,462.0,Mathematics,Ravenclaw
+3056,5,8,10,4,7,8,8.0,,False,Lumos,Unicorn Hair,Half-blood,108.0,Art,Ravenclaw
+3027,6,2,6,8,6,6,8.0,10.0,False,Protego,Unicorn Hair,Half-blood,698.0,Art,Hufflepuff
+3788,8,2,7,6,9,3,8.0,6.0,True,Lumos,Dragon Heartstring,Half-blood,290.0,History,Gryffindor
+4190,3,10,6,2,8,7,4.0,5.0,True,Protego,Dragon Heartstring,Pure-blood,962.0,Art,Slytherin
+3514,8,6,6,8,8,7,7.0,9.0,True,Stupify,Unicorn Hair,Muggle-born,478.0,Mathematics,Hufflepuff
+3331,3,8,9,4,4,10,5.0,7.0,True,Expelliarmus,Dragon Heartstring,Pure-blood,1477.0,Geography,Slytherin
+4043,7,8,10,8,8,8,8.0,6.0,True,Wingardium Leviosa,Unicorn Hair,Pure-blood,327.0,Music,Ravenclaw
+4131,7,5,7,9,4,7,8.0,10.0,True,Expelliarmus,Dragon Heartstring,Muggle-born,424.0,History,Hufflepuff
+3597,4,7,10,7,6,5,8.0,7.0,False,Lumos,Unicorn Hair,Half-blood,,Music,Ravenclaw
+3447,6,9,8,5,5,10,4.0,,False,Stupefy,Unicorn Hair,Pure-blood,977.0,History,Slytherin
+3286,5,5,5,9,4,7,9.0,8.0,True,Protego,Phoenix Feather,Half-blood,944.0,Science,Hufflepuff
+3567,10,1,7,8,7,5,6.0,6.0,True,Lumos,Phoenix Feather,Half-blood,,Music,Gryffindor
+3837,4,8,8,8,8,5,,5.0,False,Protego,Dragon Heartstring,Half-blood,680.0,History,Ravenclaw
+3744,7,8,10,8,5,6,10.0,7.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,619.0,Science,Ravenclaw
+3964,5,9,7,6,4,8,6.0,4.0,False,Protego,Unicorn Hair,Pure-blood,,Geography,Slytherin
+3451,3,8,5,4,4,9,5.0,6.0,True,Stupefy,Phoenix Feather,Pure-blood,1656.0,History,Slytherin
+3157,4,6,10,5,8,8,8.0,,False,expeliarmus,Phoenix Feather,Pure-blood,239.0,History,Ravenclaw
+3925,8,5,7,6,7,4,8.0,3.0,True,Protego,Phoenix Feather,Pure-blood,487.0,Art,Gryffindor
+3479,6,9,9,5,6,9,7.0,5.0,True,Wingardium Leviosa,Phoenix Feather,Pure-blood,1218.0,Mathematics,Slytherin
+3884,5,6,6,9,4,6,9.0,9.0,False,Stupefy,Dragon Heartstring,Muggle-born,545.0,Science,Hufflepuff
+3733,7,8,10,6,7,9,10.0,7.0,False,Stupefy,Dragon Heartstring,Half-blood,639.0,Science,Ravenclaw
+3233,6,8,8,3,4,Unknown,4.0,4.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,1859.0,Mathematics,Slytherin
+3611,5,5,10,8,8,6,9.0,7.0,True,Expelliarmus,Phoenix Feather,Pure-blood,694.0,Art,Ravenclaw
+3574,7,8,8,5,8,9,8.0,8.0,False,Lumos,Unicorn Hair,Pure-blood,126.0,History,Ravenclaw
+4003,4,5,4,8,6,7,5.0,8.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,935.0,Music,Hufflepuff
+4164,8,4,7,6,8,2,5.0,,False,Lumos,Unicorn Hair,Half-blood,116.0,History,Gryffindor
+3645,9,4,6,5,9,2,5.0,,False,Stupefy,Phoenix Feather,Half-blood,244.0,Geography,Gryffindor
+3185,7,5,10,5,6,8,10.0,6.0,False,protego,Unicorn Hair,Muggle-born,514.0,Science,Ravenclaw
+4091,5,8,7,6,8,8,7.0,7.0,True,Stupefy,Dragon Heartstring,Pure-blood,,Science,Slytherin
+4095,9,2,5,8,8,3,6.0,6.0,False,Lumos,Unicorn Hair,Pure-blood,230.0,Music,Gryffindor
+3495,4,6,8,6,8,5,10.0,8.0,False,Protego,Phoenix Feather,Muggle-born,645.0,Art,Ravenclaw
+3465,7,7,9,7,6,7,9.0,8.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,153.0,Science,Ravenclaw
+3319,5,8,9,7,5,8,9.0,,True,Stupefy,Unicorn Hair,Half-blood,273.0,Science,Ravenclaw
+3586,6,9,7,6,4,10,5.0,5.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,,Music,Slytherin
+3281,7,4,3,9,4,8,,9.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,,Geography,Hufflepuff
+3403,4,2,7,9,7,6,5.0,9.0,False,Protego,Dragon Heartstring,Muggle-born,990.0,Music,Hufflepuff
+4175,4,4,10,7,7,8,8.0,5.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,267.0,Geography,Ravenclaw
+3995,3,6,8,7,5,9,10.0,,False,Lumos,Phoenix Feather,Half-blood,355.0,Geography,Ravenclaw
+3656,6,9,5,5,7,7,8.0,7.0,True,Lumos,Phoenix Feather,Half-blood,1837.0,Art,Slytherin
+4005,5,7,8,8,8,5,,8.0,False,Stupefy,Dragon Heartstring,Pure-blood,311.0,Art,Ravenclaw
+3344,8,5,6,9,9,4,6.0,5.0,False,Protego,Unicorn Hair,Pure-blood,449.0,Science,Gryffindor
+3037,6,2,4,9,6,7,6.0,9.0,False,Lumos,Phoenix Feather,Pure-blood,419.0,Geography,Hufflepuff
+4134,7,3,6,9,10,1,6.0,5.0,True,Expelliarmus,Dragon Heartstring,Half-blood,155.0,Art,Gryffindor
+3411,6,5,10,8,8,7,9.0,7.0,False,Lumos,Dragon Heartstring,Muggle-born,341.0,Geography,Ravenclaw
+3944,6,5,5,8,7,8,,7.0,False,Lumos,Phoenix Feather,Half-blood,993.0,Science,Hufflepuff
+3053,4,5,7,9,8,7,7.0,7.0,False,Protego,Phoenix Feather,Half-blood,643.0,Art,Hufflepuff
+3252,3,4,9,4,5,5,10.0,5.0,False,Stupefy,Dragon Heartstring,Pure-blood,243.0,Mathematics,Ravenclaw
+3164,3,4,10,4,6,6,10.0,7.0,False,expeliarmus,Dragon Heartstring,Muggle-born,452.0,Mathematics,Ravenclaw
+3069,4,10,6,5,4,7,6.0,6.0,False,Lumos,Phoenix Feather,Pure-blood,819.0,Geography,Slytherin
+3044,3,8,5,6,5,8,6.0,5.0,True,expeliarmus,Dragon Heartstring,Pure-blood,1263.0,Art,Slytherin
+4158,3,10,5,3,6,10,7.0,,False,Expelliarmus,Phoenix Feather,Half-blood,501.0,Geography,Slytherin
+3714,8,4,3,8,4,4,8.0,8.0,False,Lumos,Unicorn Hair,Muggle-born,282.0,Geography,Hufflepuff
+3236,5,3,4,8,6,5,8.0,7.0,False,Expelliarmus,Phoenix Feather,Muggle-born,399.0,Science,Hufflepuff
+4179,6,10,8,6,4,7,5.0,6.0,False,Lumos,Phoenix Feather,Pure-blood,731.0,Geography,Slytherin
+3425,5,3,6,8,4,7,,7.0,False,Expelliarmus,Phoenix Feather,Pure-blood,900.0,History,Hufflepuff
+4100,4,10,7,3,8,9,8.0,4.0,True,Protego,Phoenix Feather,Pure-blood,684.0,Mathematics,Slytherin
+3075,6,4,10,8,6,9,10.0,7.0,False,Protego,Phoenix Feather,Pure-blood,697.0,Music,Ravenclaw
+3457,7,10,9,2,6,8,4.0,7.0,True,Stupefy,Phoenix Feather,Pure-blood,1204.0,Mathematics,Slytherin
+3754,7,4,8,7,7,7,9.0,7.0,False,Protego,Dragon Heartstring,Half-blood,457.0,Geography,Ravenclaw
+3972,9,3,4,5,8,Unknown,5.0,2.0,True,Wingardium Leviosa,Unicorn Hair,Pure-blood,315.0,Music,Gryffindor
+3564,7,6,7,6,7,4,8.0,4.0,False,Stupefy,Phoenix Feather,Half-blood,115.0,Mathematics,Gryffindor
+3905,6,5,3,9,4,7,8.0,9.0,True,Expelliarmus,Phoenix Feather,Pure-blood,717.0,Art,Hufflepuff
+3049,3,7,10,8,8,Unknown,9.0,8.0,False,Expelliarmus,Unicorn Hair,Pure-blood,499.0,Science,Ravenclaw
+3464,7,6,8,4,8,9,10.0,,False,Expelliarmus,Unicorn Hair,Pure-blood,413.0,Music,Ravenclaw
+3297,8,3,4,7,10,1,8.0,5.0,True,Expelliarmus,Unicorn Hair,Half-blood,473.0,Music,Gryffindor
+4102,7,10,9,5,5,7,5.0,6.0,False,protego,Phoenix Feather,Pure-blood,1197.0,Music,Slytherin
+3305,3,9,5,6,5,9,5.0,3.0,False,Expelliarmus,Unicorn Hair,Pure-blood,1549.0,History,Slytherin
+4153,5,10,8,3,5,9,4.0,3.0,True,Lumos,Phoenix Feather,Half-blood,1011.0,Geography,Slytherin
+4014,6,9,9,3,4,9,6.0,3.0,False,Lumos,Unicorn Hair,Half-blood,838.0,Science,Slytherin
+3098,6,2,3,9,5,6,5.0,9.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,721.0,History,Hufflepuff
+3374,5,9,7,6,5,8,5.0,5.0,True,Protego,Dragon Heartstring,Half-blood,619.0,Geography,Slytherin
+4155,4,5,7,10,7,8,,10.0,False,Expelliarmus,Dragon Heartstring,Half-blood,655.0,History,Hufflepuff
+3511,5,3,6,9,7,6,6.0,10.0,False,Protego,Dragon Heartstring,Muggle-born,349.0,Art,Hufflepuff
+3779,4,4,4,8,6,6,7.0,10.0,True,Protego,Unicorn Hair,Pure-blood,762.0,Music,Hufflepuff
+3534,6,5,4,9,5,6,6.0,7.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,350.0,History,Hufflepuff
+3770,7,1,4,9,8,2,6.0,4.0,True,Protego,Unicorn Hair,Half-blood,70.0,Mathematics,Gryffindor
+3168,6,3,7,8,5,6,5.0,,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,71064.0,Art,Hufflepuff
+3059,6,6,5,10,4,8,5.0,9.0,False,Lumos,Phoenix Feather,Muggle-born,,Music,Hufflepuff
+3496,9,5,6,6,10,4,5.0,4.0,False,Lumos,Phoenix Feather,Muggle-born,422.0,Music,Gryffindor
+3659,6,7,10,8,5,6,9.0,5.0,False,Lumos,Dragon Heartstring,Half-blood,,Mathematics,Ravenclaw
+3937,7,10,8,3,8,10,7.0,7.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,1015.0,History,Slytherin
+3644,9,6,6,9,8,1,5.0,,False,protego,Unicorn Hair,Half-blood,67.0,Geography,Gryffindor
+3654,3,10,5,2,5,7,8.0,7.0,False,Lumos,Dragon Heartstring,Pure-blood,1254.0,Art,Slytherin
+4140,5,9,6,2,5,10,6.0,5.0,False,Lumos,Phoenix Feather,Pure-blood,1286.0,Music,Slytherin
+3077,5,4,3,10,6,Unknown,7.0,10.0,False,Wingardium Leviosa,Phoenix Feather,Muggle-born,,Science,Hufflepuff
+3789,5,8,8,2,5,9,7.0,3.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,1836.0,Science,Slytherin
+4076,7,5,9,8,6,9,10.0,6.0,False,Wingardium Leviosa,Dragon Heartstring,Muggle-born,357.0,Science,Ravenclaw
+3813,9,2,6,9,7,4,8.0,,False,Stupify,Dragon Heartstring,Half-blood,348.0,Science,Gryffindor
+3255,5,9,9,6,8,7,7.0,7.0,True,Protego,Dragon Heartstring,Half-blood,585.0,History,Slytherin
+3102,6,2,4,9,8,8,6.0,8.0,False,Wingardium Leviosa,Unicorn Hair,Pure-blood,816.0,Geography,Hufflepuff
+4054,6,9,6,4,7,10,5.0,3.0,False,Protego,Dragon Heartstring,Pure-blood,840.0,History,Slytherin
+3537,6,2,6,9,4,4,5.0,7.0,True,Lumos,Unicorn Hair,Half-blood,950.0,Art,Hufflepuff
+3573,10,6,8,6,8,1,7.0,6.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,93.0,Geography,Gryffindor
+3445,8,5,7,6,7,1,7.0,4.0,False,Lumos,Phoenix Feather,Muggle-born,323.0,Mathematics,Gryffindor
+3677,6,5,8,8,6,7,10.0,5.0,True,expeliarmus,Dragon Heartstring,Muggle-born,434.0,Geography,Ravenclaw
+3005,8,1,5,8,9,2,5.0,2.0,False,Protego,Phoenix Feather,Muggle-born,304.0,Science,Gryffindor
+3204,3,7,9,8,5,6,8.0,7.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,640.0,Science,Ravenclaw
+3093,6,8,7,5,6,9,7.0,5.0,True,Protego,Dragon Heartstring,Half-blood,,History,Slytherin
+4181,4,7,9,5,5,7,9.0,6.0,False,Stupefy,Unicorn Hair,Half-blood,104.0,Art,Ravenclaw
+4009,9,3,8,8,8,Unknown,8.0,3.0,True,Stupefy,Unicorn Hair,Pure-blood,384.0,Art,Gryffindor
+3801,10,3,7,6,7,3,8.0,,False,Wingardium Leviosa,Unicorn Hair,Half-blood,327.0,Music,Gryffindor
+3513,3,7,8,5,9,8,9.0,6.0,False,Stupefy,Phoenix Feather,Muggle-born,,Art,Ravenclaw
+3155,5,3,4,10,5,6,9.0,10.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,,Art,Hufflepuff
+4105,4,6,6,8,8,7,5.0,9.0,False,Lumos,Unicorn Hair,Half-blood,387.0,Music,Hufflepuff
+3846,5,8,9,8,8,9,,6.0,False,Protego,Phoenix Feather,Pure-blood,183.0,Mathematics,Ravenclaw
+3280,6,8,7,3,8,9,7.0,3.0,True,Stupefy,Dragon Heartstring,Pure-blood,857.0,Science,Slytherin
+4163,10,6,6,7,9,5,7.0,3.0,True,Expelliarmus,Unicorn Hair,Half-blood,417.0,Mathematics,Gryffindor
+3633,3,6,10,5,5,8,,4.0,False,Wingardium Leviosa,Dragon Heartstring,Pure-blood,464.0,Science,Ravenclaw
+3337,8,2,8,8,8,1,7.0,3.0,False,Expelliarmus,Unicorn Hair,Pure-blood,331.0,Music,Gryffindor
+3114,7,5,5,6,7,2,6.0,5.0,False,expeliarmus,Dragon Heartstring,Half-blood,278.0,Mathematics,Gryffindor
+3505,9,4,4,8,8,4,5.0,3.0,False,Stupefy,Dragon Heartstring,Half-blood,142.0,Music,Gryffindor
+3009,4,8,8,6,7,8,10.0,6.0,False,Protego,Dragon Heartstring,Half-blood,309.0,Art,Ravenclaw
+3845,5,9,7,2,6,8,8.0,4.0,True,expeliarmus,Unicorn Hair,Pure-blood,1675.0,History,Slytherin
+3273,8,6,7,9,7,2,6.0,3.0,True,Lumos,Phoenix Feather,Half-blood,438.0,Science,Gryffindor
+3596,5,10,6,3,6,8,5.0,5.0,True,Expelliarmus,Phoenix Feather,Pure-blood,1774.0,Mathematics,Slytherin
+3485,5,10,6,6,6,8,,3.0,True,Lumos,Unicorn Hair,Pure-blood,1496.0,Geography,Slytherin
+3481,8,6,7,8,5,6,,7.0,True,Expelliarmus,Phoenix Feather,Muggle-born,543.0,History,Hufflepuff
+3570,6,8,7,2,5,9,5.0,5.0,True,Lumos,Phoenix Feather,Pure-blood,602.0,Art,Slytherin
+3126,7,7,10,8,6,Unknown,10.0,6.0,False,Protego,Dragon Heartstring,Muggle-born,383.0,Science,Ravenclaw
+3598,5,4,3,9,6,Unknown,6.0,9.0,True,protego,Phoenix Feather,Muggle-born,720.0,Science,Hufflepuff
+3765,5,9,9,5,4,Unknown,8.0,,True,Lumos,Phoenix Feather,Half-blood,1262.0,History,Slytherin
+3772,7,4,4,10,8,8,7.0,,False,Lumos,Unicorn Hair,Muggle-born,614.0,Music,Hufflepuff
+3422,6,6,9,5,6,8,9.0,5.0,True,Stupefy,Dragon Heartstring,Half-blood,211.0,History,Ravenclaw
+3217,4,8,10,4,5,Unknown,,,False,Protego,Dragon Heartstring,Muggle-born,706.0,History,Ravenclaw
+3147,6,2,6,10,5,5,6.0,8.0,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,739.0,Mathematics,Hufflepuff
+3873,3,6,9,4,7,8,10.0,6.0,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,,History,Ravenclaw
+3080,3,10,7,5,7,7,7.0,4.0,True,Protego,Dragon Heartstring,Half-blood,1979.0,Mathematics,Slytherin
+3578,5,10,8,4,8,9,7.0,,False,Stupefy,Unicorn Hair,Pure-blood,1945.0,Geography,Slytherin
+3299,10,6,6,5,8,1,7.0,5.0,False,expeliarmus,Unicorn Hair,Muggle-born,246.0,Geography,Gryffindor
+4075,7,3,5,8,7,5,5.0,3.0,False,Protego,Unicorn Hair,Muggle-born,,History,Gryffindor
+3323,3,7,10,5,9,5,10.0,6.0,False,Expelliarmus,Phoenix Feather,Half-blood,525.0,Mathematics,Ravenclaw
+3932,4,10,8,5,5,7,7.0,5.0,True,Protego,Unicorn Hair,Pure-blood,1598.0,Art,Slytherin
+3373,4,2,5,8,5,4,5.0,9.0,False,Protego,Unicorn Hair,Pure-blood,,History,Hufflepuff
+3691,6,6,7,8,4,5,9.0,,False,Protego,Phoenix Feather,Half-blood,,Mathematics,Hufflepuff
+3186,6,3,4,9,5,6,7.0,10.0,False,Lumos,Dragon Heartstring,Half-blood,794.0,Art,Hufflepuff
+3800,6,6,8,5,8,5,8.0,5.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,262.0,Science,Ravenclaw
+3532,4,8,9,6,5,6,9.0,7.0,False,Lumos,Phoenix Feather,Muggle-born,594.0,Geography,Ravenclaw
+4191,4,8,10,7,9,5,8.0,5.0,True,Lumos,Unicorn Hair,Half-blood,,Art,Ravenclaw
+3119,5,4,8,8,9,6,8.0,6.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,270.0,Science,Ravenclaw
+3592,5,7,9,6,8,5,10.0,8.0,True,Lumos,Dragon Heartstring,Muggle-born,336.0,Science,Ravenclaw
+4058,9,5,7,8,9,2,8.0,6.0,False,Stupefy,Phoenix Feather,Half-blood,56.0,Science,Gryffindor
+3864,9,3,8,6,10,5,7.0,5.0,False,Lumos,Unicorn Hair,Half-blood,138.0,Music,Gryffindor
+3849,5,3,3,10,5,6,6.0,8.0,False,Protego,Dragon Heartstring,Muggle-born,629.0,Music,Hufflepuff
+3383,7,5,8,5,6,8,9.0,8.0,False,Wingardium Leviosa,Unicorn Hair,Muggle-born,523.0,History,Ravenclaw
+3420,6,5,9,5,5,6,10.0,4.0,False,Protego,Unicorn Hair,Half-blood,371.0,Music,Ravenclaw
+3669,5,8,7,6,8,9,7.0,3.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,1713.0,Science,Slytherin
+3730,10,5,4,5,9,1,5.0,6.0,True,Expelliarmus,Phoenix Feather,Half-blood,397.0,Art,Gryffindor
+3484,3,7,8,5,6,8,10.0,6.0,False,Protego,Unicorn Hair,Pure-blood,380.0,History,Ravenclaw
+3729,7,10,6,5,5,9,6.0,6.0,False,protego,Phoenix Feather,Pure-blood,1270.0,History,Slytherin
+4078,10,6,8,9,8,5,7.0,3.0,False,Lumos,Unicorn Hair,Pure-blood,434.0,Geography,Gryffindor
+3933,8,6,7,8,4,7,6.0,10.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,,History,Hufflepuff
+3695,7,6,5,8,7,2,,4.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,195.0,Geography,Gryffindor
+3202,8,5,4,9,7,5,,,False,Protego,Phoenix Feather,Muggle-born,600.0,Science,Hufflepuff
+4127,5,8,5,3,7,8,,4.0,False,Lumos,Phoenix Feather,Pure-blood,1642.0,Mathematics,Slytherin
+3696,7,8,7,6,5,7,7.0,4.0,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,1424.0,Geography,Slytherin
+3891,4,6,9,6,7,5,10.0,6.0,True,Wingardium Leviosa,Dragon Heartstring,Pure-blood,,Geography,Ravenclaw
+4162,6,8,5,2,4,7,6.0,4.0,True,Stupefy,Phoenix Feather,Pure-blood,557.0,Art,Slytherin
+3356,4,2,5,8,6,Unknown,9.0,7.0,False,Stupify,Unicorn Hair,Muggle-born,210.0,Art,Hufflepuff
+3306,5,7,9,5,9,8,10.0,8.0,False,Lumos,Unicorn Hair,Half-blood,531.0,History,Ravenclaw
+3424,4,2,3,8,4,Unknown,5.0,10.0,True,Wingardium Leviosa,Dragon Heartstring,Muggle-born,735.0,Science,Hufflepuff
+3320,3,8,10,4,8,9,9.0,8.0,False,protego,Dragon Heartstring,Half-blood,,History,Ravenclaw
+3110,9,4,8,7,8,3,5.0,5.0,True,expeliarmus,Phoenix Feather,Muggle-born,433.0,Art,Gryffindor
+3528,5,2,5,9,4,7,9.0,9.0,False,Expelliarmus,Phoenix Feather,Half-blood,456.0,History,Hufflepuff
+3215,5,3,7,8,5,6,9.0,7.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,522.0,Art,Hufflepuff
+3957,5,6,8,8,7,8,9.0,8.0,False,Protego,Unicorn Hair,Half-blood,,Mathematics,Ravenclaw
+3228,8,6,6,10,8,4,7.0,,False,Protego,Dragon Heartstring,Half-blood,980.0,Music,Hufflepuff
+3314,8,3,7,8,5,8,7.0,10.0,True,Protego,Unicorn Hair,Muggle-born,475.0,History,Hufflepuff
+3673,7,7,9,7,8,8,9.0,5.0,False,Wingardium Leviosa,Phoenix Feather,Pure-blood,280.0,History,Ravenclaw
+4116,10,1,8,7,7,4,7.0,2.0,True,protego,Phoenix Feather,Pure-blood,380.0,Geography,Gryffindor
+3859,7,5,7,6,7,5,6.0,6.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,74.0,Music,Gryffindor
+3820,3,8,7,2,4,8,,6.0,True,Protego,Phoenix Feather,Half-blood,1184.0,Science,Slytherin
+3417,7,4,8,9,7,1,7.0,4.0,True,Protego,Phoenix Feather,Muggle-born,315.0,History,Gryffindor
+3221,8,5,7,5,10,1,,5.0,False,Lumos,Unicorn Hair,Pure-blood,476.0,Art,Gryffindor
+3531,4,9,5,5,7,10,6.0,7.0,False,Stupefy,Phoenix Feather,Pure-blood,1432.0,Mathematics,Slytherin
+3907,4,4,9,7,9,9,10.0,4.0,False,Protego,Unicorn Hair,Half-blood,664.0,History,Ravenclaw
+3825,10,6,7,8,7,2,,2.0,True,Wingardium Leviosa,Dragon Heartstring,Half-blood,242.0,Geography,Gryffindor
+3798,7,8,9,6,5,8,5.0,,False,Expelliarmus,Phoenix Feather,Pure-blood,1713.0,Science,Slytherin
+3719,4,10,8,6,7,7,8.0,7.0,True,Protego,Phoenix Feather,Half-blood,1485.0,History,Slytherin
+3919,6,8,8,5,6,9,10.0,6.0,False,Protego,Unicorn Hair,Half-blood,234.0,History,Ravenclaw
+3360,3,9,8,5,6,10,4.0,7.0,True,Stupefy,Unicorn Hair,Pure-blood,1353.0,Music,Slytherin
+4194,3,6,9,8,9,7,8.0,5.0,False,Expelliarmus,Dragon Heartstring,Pure-blood,367.0,Music,Ravenclaw
+3024,5,8,9,5,6,Unknown,9.0,6.0,False,protego,Unicorn Hair,Pure-blood,363.0,Art,Ravenclaw
+3015,6,3,5,9,5,4,9.0,9.0,False,Wingardium Leviosa,Phoenix Feather,Half-blood,847.0,Mathematics,Hufflepuff
+3739,4,6,10,6,7,7,9.0,4.0,False,Wingardium Leviosa,Dragon Heartstring,Half-blood,495.0,History,Ravenclaw
+3429,9,4,5,9,10,3,5.0,3.0,False,Wingardium Leviosa,Unicorn Hair,Half-blood,260.0,Art,Gryffindor
+3749,4,7,8,8,9,9,9.0,6.0,True,Expelliarmus,Unicorn Hair,Muggle-born,543.0,Geography,Ravenclaw
+3428,5,10,7,6,8,9,6.0,6.0,False,Stupify,Phoenix Feather,Pure-blood,1478.0,Music,Slytherin
+3988,5,7,8,8,6,7,8.0,5.0,False,Protego,Phoenix Feather,Muggle-born,201.0,Mathematics,Ravenclaw
+3478,3,10,7,6,4,9,5.0,5.0,False,Protego,Phoenix Feather,Half-blood,887.0,History,Slytherin
+3089,8,6,7,6,10,2,,6.0,True,Wingardium Leviosa,Unicorn Hair,Half-blood,,Music,Gryffindor
+3827,6,8,8,6,8,9,8.0,5.0,False,Stupefy,Dragon Heartstring,Pure-blood,259.0,History,Ravenclaw
+4132,6,8,10,4,8,Unknown,9.0,4.0,False,protego,Phoenix Feather,Pure-blood,747.0,Mathematics,Ravenclaw
+3761,6,9,7,3,5,9,4.0,4.0,False,Protego,Dragon Heartstring,Pure-blood,807.0,Science,Slytherin
+3328,7,6,4,8,9,5,8.0,5.0,True,Wingardium Leviosa,Phoenix Feather,Muggle-born,61.0,Art,Gryffindor
+3330,10,4,7,8,9,2,6.0,2.0,False,Lumos,Unicorn Hair,Half-blood,92.0,Geography,Gryffindor
+3275,7,10,5,3,8,10,6.0,4.0,True,Wingardium Leviosa,Phoenix Feather,Half-blood,563.0,Music,Slytherin
