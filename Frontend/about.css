@@ -1,0 +1,33 @@
+/* Styles specific to the WizPersona About page. */
+.about-main { padding-top: 72px; padding-bottom: 85px; }
+.about-intro { max-width: 760px; margin: 0 auto 68px; text-align: center; }
+.about-intro .eyebrow { display: flex; justify-content: center; align-items: center; gap: 10px; margin-bottom: 17px; }
+.about-intro .eyebrow span { display: inline-block; width: 28px; height: 1px; background: var(--gold); }
+.about-intro h1 { margin-bottom: 18px; }
+.about-intro h1 em, .about-section-heading h2 em { color: var(--gold-light); font-style: normal; }
+.about-lead { max-width: 650px; margin: 0 auto; color: var(--muted); font-size: 1rem; line-height: 1.9; }
+.about-section { max-width: 850px; margin: 0 auto 48px; }
+.about-section-heading { margin-bottom: 18px; }
+.about-section-heading .eyebrow { margin-bottom: 5px; }
+.about-section-heading h2 { margin: 0; font-family: var(--serif); font-size: clamp(1.55rem, 3vw, 2.1rem); font-weight: 600; }
+.about-card { padding: 25px 29px; background: linear-gradient(145deg, rgba(26,32,49,.96), rgba(18,22,34,.96)); border: 1px solid var(--line); border-radius: 8px; }
+.work-list { display: grid; grid-template-columns: 1fr 1fr; gap: 15px 30px; margin: 0; padding: 0; list-style: none; }
+.work-list li { position: relative; padding-left: 21px; color: #d8d7d2; font-size: .88rem; }
+.work-list li::before { content: "✦"; position: absolute; left: 0; color: var(--gold-light); }
+.tech-list { display: flex; flex-wrap: wrap; gap: 10px; }
+.tech-list span { padding: 9px 14px; color: #e4dfd3; background: rgba(200,169,107,.07); border: 1px solid rgba(200,169,107,.25); border-radius: 4px; font-size: .8rem; }
+.developer-card { display: flex; justify-content: space-between; align-items: center; gap: 22px; }
+.developer-card h3 { margin: 0 0 5px; color: var(--gold-light); font-family: var(--serif); font-size: 1.25rem; }
+.developer-card p { margin: 0; color: var(--muted); font-size: .83rem; }
+.developer-links { display: flex; gap: 17px; white-space: nowrap; }
+.developer-links a { color: var(--gold-light); font-size: .82rem; }
+.developer-links a:hover { color: var(--text); }
+.back-home-wrap { margin-top: 58px; text-align: center; }
+@media (max-width: 600px) {
+  .about-main { padding-top: 48px; padding-bottom: 58px; }
+  .about-intro { margin-bottom: 48px; }
+  .about-section { margin-bottom: 38px; }
+  .about-card { padding: 21px 19px; }
+  .work-list { grid-template-columns: 1fr; gap: 13px; }
+  .developer-card { align-items: flex-start; flex-direction: column; }
+}

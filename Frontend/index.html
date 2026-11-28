@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d16" />
+  <meta name="description" content="Discover your Hogwarts house with WizPersona, a machine-learning powered sorting experience." />
+  <title>WizPersona | Discover Your Hogwarts House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="WizPersona home">
+        <span class="brand-mark">W</span>
+        <span>WizPersona</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#houses">The Houses</a>
+        <a href="#sorting">Discover</a>
+        <a href="about.html">About</a>
+        <a class="nav-social" href="https://github.com/Saumik-Yadav/WizPersona" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <!-- Replace the placeholder below with your actual LinkedIn profile URL. -->
+        <a class="nav-social linkedin-link" href="https://www.linkedin.com/in/saumik-yadav-44502a3b0" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A machine-learning sorting experience</p>
+        <h1>Where do you<br /><em>truly belong?</em></h1>
+        <p class="hero-description">
+          Your qualities, talents and choices reveal more than you think.
+          Answer the questions and let WizPersona discover your Hogwarts house.
+        </p>
+        <a class="primary-link" href="#sorting">Begin the sorting <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-star star-one">✦</div>
+        <div class="hero-star star-two">✧</div>
+        <div class="hero-crest">W</div>
+        <div class="hero-caption">Your story. Your house.</div>
+      </div>
+    </section>
+
+    <section class="houses-section container" id="houses">
+      <div class="section-heading">
+        <p class="eyebrow">Four houses. Four legacies.</p>
+        <h2>The Houses of <em>Hogwarts</em></h2>
+        <p>Meet the four houses and the professors who guide them.</p>
+      </div>
+
+      <div class="houses-grid">
+        <article class="house-card gryffindor-card">
+          <div class="house-card-top">
+            <div class="house-crest crest-sprite crest-gryffindor" role="img" aria-label="Gryffindor house crest"></div>
+            <div>
+              <p class="house-kicker">Courage · Bravery</p>
+              <h3>Gryffindor</h3>
+            </div>
+          </div>
+          <div class="professor-row">
+            <img src="https://contentful.harrypotter.com/usf1vwtuqyxm/29RwF5elUUbIPdlthQGvEX/16704d7008c3411091a3f013b24360c8/minerva-mcgonagall_3_1800x1248.png" alt="Professor Minerva McGonagall" loading="lazy" />
+            <div><span>Head of House</span><strong>Minerva McGonagall</strong></div>
+          </div>
+        </article>
+
+        <article class="house-card slytherin-card">
+          <div class="house-card-top">
+            <div class="house-crest crest-sprite crest-slytherin" role="img" aria-label="Slytherin house crest"></div>
+            <div>
+              <p class="house-kicker">Ambition · Cunning</p>
+              <h3>Slytherin</h3>
+            </div>
+          </div>
+          <div class="professor-row">
+            <img src="https://images.microcms-assets.io/assets/0b14285f4439472096dc5edecad7e15f/23c06c0ba10d4f9b8e007965fd274668/%E3%82%BB%E3%83%95%E3%82%99%E3%83%AB%E3%82%B9%E3%83%BB%E3%82%B9%E3%83%8D%E3%82%A4%E3%83%95%E3%82%9A_1.jpg?h=630&w=1200" alt="Professor Severus Snape" loading="lazy" />
+            <div><span>Head of House</span><strong>Severus Snape</strong></div>
+          </div>
+        </article>
+
+        <article class="house-card ravenclaw-card">
+          <div class="house-card-top">
+            <div class="house-crest crest-sprite crest-ravenclaw" role="img" aria-label="Ravenclaw house crest"></div>
+            <div>
+              <p class="house-kicker">Wisdom · Learning</p>
+              <h3>Ravenclaw</h3>
+            </div>
+          </div>
+          <div class="professor-row">
+            <img src="https://contentful.harrypotter.com/usf1vwtuqyxm/7zwF0icg0kQW2ejGM7mqw2/29f2491ad063a317fb55a6f6c69aecce/flitwich-quiz-image.jpg" alt="Professor Filius Flitwick" loading="lazy" />
+            <div><span>Head of House</span><strong>Filius Flitwick</strong></div>
+          </div>
+        </article>
+
+        <article class="house-card hufflepuff-card">
+          <div class="house-card-top">
+            <div class="house-crest crest-sprite crest-hufflepuff" role="img" aria-label="Hufflepuff house crest"></div>
+            <div>
+              <p class="house-kicker">Loyalty · Patience</p>
+              <h3>Hufflepuff</h3>
+            </div>
+          </div>
+          <div class="professor-row">
+            <img src="https://images.microcms-assets.io/assets/0b14285f4439472096dc5edecad7e15f/69d04438eb5a4b3c8dce4a4f49202301/cj707ifl.png?fm=webp&w=560" alt="Professor Pomona Sprout" loading="lazy" />
+            <div><span>Head of House</span><strong>Pomona Sprout</strong></div>
+          </div>
+        </article>
+      </div>
+      <p class="image-note">House crest artwork and professor portraits are loaded from external image hosts.</p>
+    </section>
+
+    <section class="sorting-section container" id="sorting">
+      <div class="section-heading">
+        <p class="eyebrow">The Sorting Hat is listening</p>
+        <h2>Discover your <em>house</em></h2>
+        <p>Rate each quality from 1 to 10, then choose your magical preferences.</p>
+      </div>
+
+      <form id="prediction-form" class="prediction-form">
+        <div class="form-card">
+          <div class="form-card-heading">
+            <span class="number-badge">01</span>
+            <div><h3>Personality traits</h3><p>How would you rate yourself?</p></div>
+          </div>
+          <div class="sliders-grid">
+            <div class="slider-field">
+              <div class="slider-label"><label for="Courage">Courage</label><output id="Courage-value" for="Courage">5</output></div>
+              <input class="rating-slider" type="range" id="Courage" name="Courage" min="1" max="10" step="1" value="5" />
+              <div class="range-ends"><span>Low</span><span>High</span></div>
+            </div>
+            <div class="slider-field">
+              <div class="slider-label"><label for="Ambition">Ambition</label><output id="Ambition-value" for="Ambition">5</output></div>
+              <input class="rating-slider" type="range" id="Ambition" name="Ambition" min="1" max="10" step="1" value="5" />
+              <div class="range-ends"><span>Low</span><span>High</span></div>
+            </div>
+            <div class="slider-field">
+              <div class="slider-label"><label for="Intelligence">Intelligence</label><output id="Intelligence-value" for="Intelligence">5</output></div>
+              <input class="rating-slider" type="range" id="Intelligence" name="Intelligence" min="1" max="10" step="1" value="5" />
+              <div class="range-ends"><span>Low</span><span>High</span></div>
+            </div>
+            <div class="slider-field">
+              <div class="slider-label"><label for="Loyalty">Loyalty</label><output id="Loyalty-value" for="Loyalty">5</output></div>
+              <input class="rating-slider" type="range" id="Loyalty" name="Loyalty" min="1" max="10" step="1" value="5" />
+              <div class="range-ends"><span>Low</span><span>High</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="form-card-heading">
+            <span class="number-badge">02</span>
+            <div><h3>Magical skills</h3><p>Rate your abilities in the wizarding world.</p></div>
+          </div>
+          <div class="sliders-grid">
+            <div class="slider-field">
+              <div class="slider-label"><label for="DADA_Skill">Defence Against the Dark Arts</label><output id="DADA_Skill-value" for="DADA_Skill">5</output></div>
+              <input class="rating-slider" type="range" id="DADA_Skill" name="DADA_Skill" min="1" max="10" step="1" value="5" />
+              <div class="range-ends"><span>Beginner</span><span>Expert</span></div>
+            </div>
+            <div class="slider-field">
+              <div class="slider-label"><label for="Potions_Skill">Potions</label><output id="Potions_Skill-value" for="Potions_Skill">5</output></div>
+              <input class="rating-slider" type="range" id="Potions_Skill" name="Potions_Skill" min="1" max="10" step="1" value="5" />
+              <div class="range-ends"><span>Beginner</span><span>Expert</span></div>
+            </div>
+            <div class="slider-field">
+              <div class="slider-label"><label for="Charms_Skill">Charms</label><output id="Charms_Skill-value" for="Charms_Skill">5</output></div>
+              <input class="rating-slider" type="range" id="Charms_Skill" name="Charms_Skill" min="1" max="10" step="1" value="5" />
+              <div class="range-ends"><span>Beginner</span><span>Expert</span></div>
+            </div>
+            <div class="slider-field">
+              <div class="slider-label"><label for="Herbology_Skill">Herbology</label><output id="Herbology_Skill-value" for="Herbology_Skill">5</output></div>
+              <input class="rating-slider" type="range" id="Herbology_Skill" name="Herbology_Skill" min="1" max="10" step="1" value="5" />
+              <div class="range-ends"><span>Beginner</span><span>Expert</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card preferences-card">
+          <div class="form-card-heading">
+            <span class="number-badge">03</span>
+            <div><h3>Your preferences</h3><p>Choose one option for each question.</p></div>
+          </div>
+          <div class="selects-grid">
+            <div class="select-field">
+              <label for="Favorite_Spell">What is your favourite spell?</label>
+              <select id="Favorite_Spell" name="Favorite_Spell" required>
+                <option value="" disabled selected>Select a spell</option>
+                <option value="lumos">Lumos</option>
+                <option value="wingardium leviosa">Wingardium Leviosa</option>
+                <option value="protego">Protego</option>
+                <option value="expelliarmus">Expelliarmus</option>
+                <option value="stupefy">Stupefy</option>
+              </select>
+            </div>
+            <div class="select-field">
+              <label for="Favorite_Muggle_Subject">What is your favourite Muggle subject?</label>
+              <select id="Favorite_Muggle_Subject" name="Favorite_Muggle_Subject" required>
+                <option value="" disabled selected>Select a subject</option>
+                <option value="History">History</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Art">Art</option>
+                <option value="Science">Science</option>
+                <option value="Music">Music</option>
+                <option value="Geography">Geography</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-submit-wrap">
+          <p class="form-hint">There are no right or wrong answers. Be true to yourself.</p>
+          <button class="submit-button" id="submit-button" type="submit">
+            <span class="button-label">Discover my house</span><span class="button-arrow">✦</span>
+          </button>
+          <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <section class="result-section" id="result-section" aria-live="polite" hidden>
+        <div class="result-card" id="result-card">
+          <div class="result-overline">✦ The Sorting Hat has spoken ✦</div>
+          <div class="result-layout">
+            <div class="result-visual">
+              <div class="result-crest crest-sprite" id="result-crest" role="img" aria-label="Predicted house crest"></div>
+              <div class="animal-photo animal-sprite" id="animal-photo" role="img" aria-label="House animal"></div>
+            </div>
+            <div class="result-copy">
+              <p class="result-label">Your Hogwarts house is</p>
+              <h2 id="predicted-house">Gryffindor</h2>
+              <p id="result-message" class="result-message">Congratulations! Your Hogwarts journey begins here.</p>
+              <p id="house-professor" class="house-professor"></p>
+            </div>
+          </div>
+          <button type="button" class="try-again-button" id="try-again-button">Try again</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>WizPersona <span>✦</span> A Hogwarts house prediction project</p>
+    <p>Built with machine learning and a little magic.</p>
+  </footer>
+</body>
+</html>
